@@ -1,0 +1,49 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "twilightforest:hydra_trophy",
+      "required": false
+    },
+    {
+      "id": "twilightforest:ur_ghast_trophy",
+      "required": false
+    },
+    {
+      "id": "twilightforest:snow_queen_trophy",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:dead_king_phylactery",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ignitium_ingot",
+      "required": false
+    },
+    {
+      "id": "cataclysm:cursium_ingot",
+      "required": false
+    },
+    {
+      "id": "cataclysm:witherite_ingot",
+      "required": false
+    },
+    {
+      "id": "cataclysm:enderite_ingot",
+      "required": false
+    },
+    {
+      "id": "cataclysm:essence_of_the_storm",
+      "required": false
+    },
+    {
+      "id": "cataclysm:abyssal_egg",
+      "required": false
+    },
+    {
+      "id": "cataclysm:sandstorm_in_a_bottle",
+      "required": false
+    }
+  ]
+}

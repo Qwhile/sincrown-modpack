@@ -1,0 +1,167 @@
+{
+  id: "5C0400000000012C",
+  filename: "03_arcana_and_arms",
+  order_index: 2,
+  group: "",
+  default_quest_shape: "circle",
+  quest_links: [],
+  quests: [
+    {
+      id: "5C0400000000012D",
+      x: 0.0,
+      y: 0.0,
+      dependencies: [
+        "5C04000000000066"
+      ],
+      tasks: [
+        {
+          id: "5C04000000000515",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C040000000008FD",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C0400000000012E",
+      x: 2.0,
+      y: 0.0,
+      dependencies: [
+        "5C0400000000012D"
+      ],
+      tasks: [
+        {
+          id: "5C04000000000516",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C040000000008FE",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C0400000000012F",
+      x: 4.0,
+      y: 0.0,
+      dependencies: [
+        "5C0400000000012E"
+      ],
+      tasks: [
+        {
+          id: "5C04000000000517",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C040000000008FF",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C04000000000130",
+      x: 0.0,
+      y: 2.0,
+      dependencies: [
+        "5C04000000000066"
+      ],
+      tasks: [
+        {
+          id: "5C04000000000518",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C04000000000900",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C04000000000131",
+      x: 2.0,
+      y: 2.0,
+      dependencies: [
+        "5C04000000000130"
+      ],
+      tasks: [
+        {
+          id: "5C04000000000519",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C04000000000901",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C04000000000132",
+      x: 4.0,
+      y: 2.0,
+      dependencies: [
+        "5C04000000000131"
+      ],
+      tasks: [
+        {
+          id: "5C0400000000051A",
+          type: "item",
+          item: {
+            count: 1,
+            id: "sincrown:warden_ingot"
+          },
+          count: 1
+        }
+      ],
+      rewards: [
+        {
+          id: "5C04000000000902",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C04000000000133",
+      x: 6.0,
+      y: 2.0,
+      dependencies: [
+        "5C04000000000132"
+      ],
+      tasks: [
+        {
+          id: "5C0400000000051B",
+          type: "item",
+          item: {
+            count: 1,
+            id: "sincrown:ashen_ingot"
+          },
+          count: 1
+        }
+      ],
+      rewards: [
+        {
+          id: "5C04000000000903",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    }
+  ]
+}

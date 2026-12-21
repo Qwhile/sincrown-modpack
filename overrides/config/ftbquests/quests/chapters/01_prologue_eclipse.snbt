@@ -1,0 +1,181 @@
+{
+  id: "5C04000000000064",
+  filename: "01_prologue_eclipse",
+  order_index: 0,
+  group: "",
+  default_quest_shape: "circle",
+  quest_links: [],
+  quests: [
+    {
+      id: "5C04000000000065",
+      x: 0.0,
+      y: 0.0,
+      dependencies: [],
+      tasks: [
+        {
+          id: "5C0400000000044D",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C04000000000835",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C04000000000066",
+      x: 2.0,
+      y: 0.0,
+      dependencies: [
+        "5C04000000000065"
+      ],
+      tasks: [
+        {
+          id: "5C0400000000044E",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C04000000000836",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C04000000000067",
+      x: 2.0,
+      y: -2.0,
+      dependencies: [
+        "5C04000000000065"
+      ],
+      tasks: [
+        {
+          id: "5C0400000000044F",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C04000000000837",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C04000000000068",
+      x: 4.0,
+      y: -2.0,
+      dependencies: [
+        "5C04000000000067"
+      ],
+      tasks: [
+        {
+          id: "5C04000000000450",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C04000000000838",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C04000000000069",
+      x: 4.0,
+      y: 2.0,
+      dependencies: [
+        "5C04000000000065"
+      ],
+      tasks: [
+        {
+          id: "5C04000000000451",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C04000000000839",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C0400000000006A",
+      x: 4.0,
+      y: 0.0,
+      dependencies: [
+        "5C04000000000066"
+      ],
+      tasks: [
+        {
+          id: "5C04000000000452",
+          type: "item",
+          item: {
+            count: 1,
+            id: "sincrown:sin_altar"
+          },
+          count: 1
+        }
+      ],
+      rewards: [
+        {
+          id: "5C0400000000083A",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C0400000000006B",
+      x: 6.0,
+      y: 0.0,
+      dependencies: [
+        "5C0400000000006A"
+      ],
+      tasks: [
+        {
+          id: "5C04000000000453",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C0400000000083B",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C0400000000006C",
+      x: 8.0,
+      y: 0.0,
+      dependencies: [
+        "5C0400000000006B"
+      ],
+      tasks: [
+        {
+          id: "5C04000000000454",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C0400000000083C",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    }
+  ]
+}

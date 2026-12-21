@@ -1,0 +1,53 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "twilightforest:naga_trophy",
+      "required": false
+    },
+    {
+      "id": "twilightforest:lich_trophy",
+      "required": false
+    },
+    {
+      "id": "twilightforest:minoshroom_trophy",
+      "required": false
+    },
+    {
+      "id": "twilightforest:knight_phantom_trophy",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:legendary_ink",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:cinderous_soul_rune",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:eldritch_manuscript",
+      "required": false
+    },
+    {
+      "id": "apotheosis:godforged_pearl",
+      "required": false
+    },
+    {
+      "id": "cataclysm:monstrous_horn",
+      "required": false
+    },
+    {
+      "id": "cataclysm:void_core",
+      "required": false
+    },
+    {
+      "id": "cataclysm:remnant_skull",
+      "required": false
+    },
+    {
+      "id": "cataclysm:crystallized_coral",
+      "required": false
+    }
+  ]
+}

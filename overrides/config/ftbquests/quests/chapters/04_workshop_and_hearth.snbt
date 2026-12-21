@@ -1,0 +1,163 @@
+{
+  id: "5C04000000000190",
+  filename: "04_workshop_and_hearth",
+  order_index: 3,
+  group: "",
+  default_quest_shape: "circle",
+  quest_links: [],
+  quests: [
+    {
+      id: "5C04000000000191",
+      x: 0.0,
+      y: 0.0,
+      dependencies: [
+        "5C04000000000066"
+      ],
+      tasks: [
+        {
+          id: "5C04000000000579",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C04000000000961",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C04000000000192",
+      x: 2.0,
+      y: 0.0,
+      dependencies: [
+        "5C04000000000191"
+      ],
+      tasks: [
+        {
+          id: "5C0400000000057A",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C04000000000962",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C04000000000193",
+      x: 4.0,
+      y: 0.0,
+      dependencies: [
+        "5C04000000000192"
+      ],
+      tasks: [
+        {
+          id: "5C0400000000057B",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C04000000000963",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C04000000000194",
+      x: 6.0,
+      y: 0.0,
+      dependencies: [
+        "5C04000000000193"
+      ],
+      tasks: [
+        {
+          id: "5C0400000000057C",
+          type: "item",
+          item: {
+            count: 1,
+            id: "sincrown:greed_coin"
+          },
+          count: 1
+        }
+      ],
+      rewards: [
+        {
+          id: "5C04000000000964",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C04000000000195",
+      x: 2.0,
+      y: 2.0,
+      dependencies: [
+        "5C04000000000191"
+      ],
+      tasks: [
+        {
+          id: "5C0400000000057D",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C04000000000965",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C04000000000196",
+      x: 4.0,
+      y: 2.0,
+      dependencies: [
+        "5C04000000000195"
+      ],
+      tasks: [
+        {
+          id: "5C0400000000057E",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C04000000000966",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C04000000000197",
+      x: 6.0,
+      y: 2.0,
+      dependencies: [
+        "5C04000000000194",
+        "5C04000000000196"
+      ],
+      tasks: [
+        {
+          id: "5C0400000000057F",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C04000000000967",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    }
+  ]
+}

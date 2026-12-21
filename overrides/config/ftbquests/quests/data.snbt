@@ -1,0 +1,7 @@
+{
+  version: 13,
+  fallback_locale: "zh_cn",
+  default_quest_shape: "circle",
+  default_reward_team: false,
+  default_consume_items: false
+}

@@ -1,0 +1,395 @@
+{
+  "name": "SinCrown: Eclipse Pack",
+  "version": "0.4.0",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.268",
+  "java": 21,
+  "groups": {
+    "core": [
+      {
+        "slug": "sincrown",
+        "mod_id": "sincrown",
+        "side": "both",
+        "required": true,
+        "source": "local",
+        "purpose": "世界堕落位阶、三罪与跨系技能",
+        "filename": "sincrown-0.4.0.jar",
+        "sha256": "416352d86b514a69eba9b39d2f44488c25f8a834d729e665e00df909b8de0160"
+      },
+      {
+        "slug": "curios",
+        "mod_id": "curios",
+        "side": "both",
+        "required": true,
+        "source": "modrinth",
+        "purpose": "圣遗物与印记槽"
+      },
+      {
+        "slug": "geckolib",
+        "mod_id": "geckolib",
+        "side": "both",
+        "required": true,
+        "source": "modrinth",
+        "purpose": "魔君骨骼动画"
+      },
+      {
+        "slug": "patchouli",
+        "mod_id": "patchouli",
+        "side": "both",
+        "required": true,
+        "source": "modrinth",
+        "purpose": "罪冕启示录与祭坛投影"
+      },
+      {
+        "slug": "kubejs",
+        "mod_id": "kubejs",
+        "side": "both",
+        "required": true,
+        "source": "modrinth",
+        "purpose": "位阶门禁与联动配方",
+        "version_prefix": "2101."
+      },
+      {
+        "slug": "architectury-api",
+        "mod_id": "architectury",
+        "side": "both",
+        "required": true,
+        "source": "modrinth",
+        "purpose": "FTB与武器库接口"
+      },
+      {
+        "slug": "ftb-library",
+        "mod_id": "ftblibrary",
+        "side": "both",
+        "required": true,
+        "source": "curseforge",
+        "purpose": "任务界面与SNBT支持",
+        "project_id": 404465,
+        "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-library/files",
+        "manual": "选择 1.21.1 / NeoForge 正式版，放入 overrides/mods/；不包含 sources 或 dev 包。",
+        "filename": "ftb-library-neoforge-2101.1.41.jar",
+        "maven": "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-library-neoforge/2101.1.41/ftb-library-neoforge-2101.1.41.jar",
+        "sha512": "aa924709204103a4bd60186e463d0172448c8f4806eb8799bf6facb80d98e9987581df50865033c9e7423d495836509e2b9ef7a9e5800480e0c02d3d4218820c"
+      },
+      {
+        "slug": "ftb-teams",
+        "mod_id": "ftbteams",
+        "side": "both",
+        "required": true,
+        "source": "curseforge",
+        "purpose": "联机小队进度",
+        "project_id": 404468,
+        "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-teams/files",
+        "manual": "选择 1.21.1 / NeoForge 正式版，放入 overrides/mods/；不包含 sources 或 dev 包。",
+        "filename": "ftb-teams-neoforge-2101.1.12.jar",
+        "maven": "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-teams-neoforge/2101.1.12/ftb-teams-neoforge-2101.1.12.jar",
+        "sha512": "c2c8853615c1ec97e0ace07c320db8f0ad4a18c59746e1d30c86f7af0e6ad36d9bbfe0ca6a365aa63d29244e1690323296fb29d99a38bab97e2c19181a57e376"
+      },
+      {
+        "slug": "ftb-quests",
+        "mod_id": "ftbquests",
+        "side": "both",
+        "required": true,
+        "source": "curseforge",
+        "purpose": "五章任务书",
+        "project_id": 289412,
+        "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests/files",
+        "manual": "选择 1.21.1 / NeoForge 正式版，放入 overrides/mods/；不包含 sources 或 dev 包。",
+        "filename": "ftb-quests-neoforge-2101.1.42.jar",
+        "maven": "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-quests-neoforge/2101.1.42/ftb-quests-neoforge-2101.1.42.jar",
+        "sha512": "e458a70ce2eae777a406ace7775b05b4e49881a914e7680be70dc598548240ec117ef255035f5b9fa4742cd106d91c41737078a0265f34683b7603c95f80c709"
+      },
+      {
+        "slug": "paxi",
+        "mod_id": "paxi",
+        "side": "both",
+        "required": true,
+        "source": "modrinth",
+        "purpose": "全局数据包加载"
+      }
+    ],
+    "combat_magic": [
+      {
+        "slug": "irons-spells-n-spellbooks",
+        "mod_id": "irons_spellbooks",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "铁魔法书、死王与法术养成"
+      },
+      {
+        "slug": "better-combat",
+        "mod_id": "bettercombat",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "武器动作与连段"
+      },
+      {
+        "slug": "simply-swords",
+        "mod_id": "simplyswords",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "异型武器与流派"
+      },
+      {
+        "slug": "artifacts",
+        "mod_id": "artifacts",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "探险饰品"
+      }
+    ],
+    "exploration_boss": [
+      {
+        "slug": "l_enders-cataclysm",
+        "mod_id": "cataclysm",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "第四幕灾变讨伐"
+      },
+      {
+        "slug": "the-twilight-forest",
+        "mod_id": "twilightforest",
+        "side": "both",
+        "required": false,
+        "source": "curseforge",
+        "purpose": "第二幕暮色远征",
+        "project_id": 227639,
+        "url": "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest/files/7797302",
+        "manual": "在官方页面手动下载 1.21.1 NeoForge 正式版，原文件名放到 overrides/mods/，以 --require-twilight 强制检查。",
+        "filename": "twilightforest-1.21.1-4.8.3345-universal.jar"
+      },
+      {
+        "slug": "yungs-better-dungeons",
+        "mod_id": "betterdungeons",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "地牢补给"
+      },
+      {
+        "slug": "yungs-better-strongholds",
+        "mod_id": "betterstrongholds",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "要塞重制"
+      },
+      {
+        "slug": "yungs-better-mineshafts",
+        "mod_id": "bettermineshafts",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "矿井探索"
+      },
+      {
+        "slug": "yungs-better-nether-fortresses",
+        "mod_id": "betterfortresses",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "下界要塞"
+      },
+      {
+        "slug": "structory",
+        "mod_id": "structory",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "地表遗迹"
+      }
+    ],
+    "progression_gear": [
+      {
+        "slug": "apotheosis",
+        "mod_id": "apotheosis",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "词缀与重铸"
+      },
+      {
+        "slug": "apothic-attributes",
+        "mod_id": "apothic_attributes",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "伤害与恢复属性"
+      },
+      {
+        "slug": "apothic-enchanting",
+        "mod_id": "apothic_enchanting",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "附魔成长"
+      },
+      {
+        "slug": "apothic-spawners",
+        "mod_id": "apothic_spawners",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "刷怪笼调整"
+      }
+    ],
+    "create_life": [
+      {
+        "slug": "create",
+        "mod_id": "create",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "机械动力营地"
+      },
+      {
+        "slug": "farmers-delight",
+        "mod_id": "farmersdelight",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "料理补给"
+      },
+      {
+        "slug": "sophisticated-backpacks",
+        "mod_id": "sophisticatedbackpacks",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "远征背包"
+      },
+      {
+        "slug": "sophisticated-storage",
+        "mod_id": "sophisticatedstorage",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "营地仓储"
+      },
+      {
+        "slug": "waystones",
+        "mod_id": "waystones",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "营地传送网络"
+      }
+    ],
+    "qol_perf": [
+      {
+        "slug": "sodium",
+        "mod_id": "sodium",
+        "side": "client",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "区块渲染"
+      },
+      {
+        "slug": "lithium",
+        "mod_id": "lithium",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "模拟优化"
+      },
+      {
+        "slug": "ferrite-core",
+        "mod_id": "ferritecore",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "内存优化"
+      },
+      {
+        "slug": "modernfix",
+        "mod_id": "modernfix",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "加载与内存优化"
+      },
+      {
+        "slug": "entityculling",
+        "mod_id": "entityculling",
+        "side": "client",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "遮挡剔除"
+      },
+      {
+        "slug": "jei",
+        "mod_id": "jei",
+        "side": "client",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "合成查询"
+      },
+      {
+        "slug": "jade",
+        "mod_id": "jade",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "方块信息"
+      },
+      {
+        "slug": "xaeros-minimap",
+        "mod_id": "xaerominimap",
+        "side": "client",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "近距导航"
+      },
+      {
+        "slug": "xaeros-world-map",
+        "mod_id": "xaeroworldmap",
+        "side": "client",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "世界地图"
+      },
+      {
+        "slug": "sound-physics-remastered",
+        "mod_id": "sound_physics_remastered",
+        "side": "client",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "可选环境反射（仅预发布，需显式选择）",
+        "opt_in_beta": true
+      },
+      {
+        "slug": "appleskin",
+        "mod_id": "appleskin",
+        "side": "client",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "饱食信息"
+      },
+      {
+        "slug": "corpse",
+        "mod_id": "corpse",
+        "side": "both",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "远征遗物回收"
+      },
+      {
+        "slug": "mouse-tweaks",
+        "mod_id": "mousetweaks",
+        "side": "client",
+        "required": false,
+        "source": "modrinth",
+        "purpose": "物品整理"
+      }
+    ]
+  },
+  "dependency_beta_fallback": {
+    "gedNE4y2": "Player Animator: Better Combat / Iron’s Spells 的必要依赖，目标环境无正式版",
+    "7tEfOcA7": "MezzConfig: JEI 的必要依赖，目标环境无正式版"
+  }
+}

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.jar binary
+# Lockfile checks the exact bytes of this input, including line endings.
+/manifests/mods.json -text whitespace=cr-at-eol

@@ -1,0 +1,45 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "twilightforest:knightmetal_ingot",
+      "required": false
+    },
+    {
+      "id": "twilightforest:fiery_ingot",
+      "required": false
+    },
+    {
+      "id": "twilightforest:naga_scale",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:epic_ink",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:cooldown_rune",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:protection_rune",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:mana_upgrade_orb",
+      "required": false
+    },
+    {
+      "id": "apotheosis:arcane_sands",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ancient_metal_ingot",
+      "required": false
+    },
+    {
+      "id": "cataclysm:amethyst_crab_shell",
+      "required": false
+    }
+  ]
+}

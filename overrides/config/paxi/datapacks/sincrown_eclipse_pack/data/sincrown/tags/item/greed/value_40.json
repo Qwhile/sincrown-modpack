@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "twilightforest:ironwood_ingot",
+      "required": false
+    },
+    {
+      "id": "twilightforest:steeleaf_ingot",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:arcane_ingot",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:arcane_rune",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:fire_rune",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:ice_rune",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:lightning_rune",
+      "required": false
+    },
+    {
+      "id": "cataclysm:black_steel_ingot",
+      "required": false
+    }
+  ]
+}

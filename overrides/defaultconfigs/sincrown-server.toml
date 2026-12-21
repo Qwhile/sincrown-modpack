@@ -1,0 +1,16 @@
+# 新存档默认值；已有世界请停服后同步到 <世界>/serverconfig/。
+# 三罪相同业力节奏；魔君先按世界与人数缩放，再应用倍率与生命上限。
+karmaMultiplier = 0.85
+bossHealthMultiplier = 2.2
+bossDamageMultiplier = 1.45
+bossHealthCap = 4096
+# 购买力 60%，同档需约 1.67 倍财富；鼓励跨系接力。
+envyEssenceScale = 0.85
+greedWealthScale = 0.6
+wrathPowerScale = 0.9
+resonanceDamageScale = 1.35
+allowCrossModElites = true
+# 满序后每 180 无序之业换一点。
+chaoticKarmaPerPoint = 180
+crossPathPassiveScale = 0.45
+crossPathActiveScale = 0.75

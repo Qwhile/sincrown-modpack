@@ -1,0 +1,355 @@
+{
+  id: "5C040000000001F4",
+  filename: "05_twilight_and_cataclysm",
+  order_index: 4,
+  group: "",
+  default_quest_shape: "circle",
+  quest_links: [],
+  quests: [
+    {
+      id: "5C040000000001F5",
+      x: 0.0,
+      y: -3.0,
+      dependencies: [
+        "5C04000000000065"
+      ],
+      tasks: [
+        {
+          id: "5C040000000005DD",
+          type: "advancement",
+          advancement: "sincrown_pack:tier_2"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C040000000009C5",
+          type: "xp",
+          xp: 60
+        }
+      ],
+      shape: "diamond"
+    },
+    {
+      id: "5C040000000001F6",
+      x: 2.0,
+      y: -3.0,
+      dependencies: [
+        "5C040000000001F5"
+      ],
+      tasks: [
+        {
+          id: "5C040000000005DE",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C040000000009C6",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C040000000001F7",
+      x: 4.0,
+      y: -3.0,
+      dependencies: [
+        "5C040000000001F6"
+      ],
+      tasks: [
+        {
+          id: "5C040000000005DF",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C040000000009C7",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C040000000001F8",
+      x: 6.0,
+      y: -3.0,
+      dependencies: [
+        "5C040000000001F7"
+      ],
+      tasks: [
+        {
+          id: "5C040000000005E0",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C040000000009C8",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C040000000001F9",
+      x: 8.0,
+      y: -3.0,
+      dependencies: [
+        "5C040000000001F8"
+      ],
+      tasks: [
+        {
+          id: "5C040000000005E1",
+          type: "checkmark"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C040000000009C9",
+          type: "xp",
+          xp: 15
+        }
+      ]
+    },
+    {
+      id: "5C040000000001FA",
+      x: 0.0,
+      y: 1.0,
+      dependencies: [
+        "5C04000000000065"
+      ],
+      tasks: [
+        {
+          id: "5C040000000005E2",
+          type: "advancement",
+          advancement: "sincrown_pack:cataclysm_open"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C040000000009CA",
+          type: "xp",
+          xp: 80
+        }
+      ],
+      shape: "diamond"
+    },
+    {
+      id: "5C040000000001FB",
+      x: 2.0,
+      y: 0.0,
+      dependencies: [
+        "5C040000000001FA"
+      ],
+      tasks: [
+        {
+          id: "5C040000000005E3",
+          type: "advancement",
+          advancement: "cataclysm:kill_monstrosity"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C040000000009CB",
+          type: "xp",
+          xp: 80
+        }
+      ],
+      shape: "diamond"
+    },
+    {
+      id: "5C040000000001FC",
+      x: 4.0,
+      y: 0.0,
+      dependencies: [
+        "5C040000000001FA"
+      ],
+      tasks: [
+        {
+          id: "5C040000000005E4",
+          type: "advancement",
+          advancement: "cataclysm:kill_ender_guardian"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C040000000009CC",
+          type: "xp",
+          xp: 80
+        }
+      ],
+      shape: "diamond"
+    },
+    {
+      id: "5C040000000001FD",
+      x: 6.0,
+      y: 0.0,
+      dependencies: [
+        "5C040000000001FA"
+      ],
+      tasks: [
+        {
+          id: "5C040000000005E5",
+          type: "advancement",
+          advancement: "cataclysm:kill_ignis"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C040000000009CD",
+          type: "xp",
+          xp: 80
+        }
+      ],
+      shape: "diamond"
+    },
+    {
+      id: "5C040000000001FE",
+      x: 8.0,
+      y: 0.0,
+      dependencies: [
+        "5C040000000001FA"
+      ],
+      tasks: [
+        {
+          id: "5C040000000005E6",
+          type: "advancement",
+          advancement: "cataclysm:kill_harbinger"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C040000000009CE",
+          type: "xp",
+          xp: 80
+        }
+      ],
+      shape: "diamond"
+    },
+    {
+      id: "5C040000000001FF",
+      x: 2.0,
+      y: 3.0,
+      dependencies: [
+        "5C040000000001FA"
+      ],
+      tasks: [
+        {
+          id: "5C040000000005E7",
+          type: "advancement",
+          advancement: "cataclysm:kill_leviathan"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C040000000009CF",
+          type: "xp",
+          xp: 80
+        }
+      ],
+      shape: "diamond"
+    },
+    {
+      id: "5C04000000000200",
+      x: 4.0,
+      y: 3.0,
+      dependencies: [
+        "5C040000000001FA"
+      ],
+      tasks: [
+        {
+          id: "5C040000000005E8",
+          type: "advancement",
+          advancement: "cataclysm:kill_remnant"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C040000000009D0",
+          type: "xp",
+          xp: 80
+        }
+      ],
+      shape: "diamond"
+    },
+    {
+      id: "5C04000000000201",
+      x: 6.0,
+      y: 3.0,
+      dependencies: [
+        "5C040000000001FA"
+      ],
+      tasks: [
+        {
+          id: "5C040000000005E9",
+          type: "advancement",
+          advancement: "cataclysm:kill_maledictus"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C040000000009D1",
+          type: "xp",
+          xp: 80
+        }
+      ],
+      shape: "diamond"
+    },
+    {
+      id: "5C04000000000202",
+      x: 8.0,
+      y: 3.0,
+      dependencies: [
+        "5C040000000001FA"
+      ],
+      tasks: [
+        {
+          id: "5C040000000005EA",
+          type: "advancement",
+          advancement: "cataclysm:kill_scylla"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C040000000009D2",
+          type: "xp",
+          xp: 80
+        }
+      ],
+      shape: "diamond"
+    },
+    {
+      id: "5C04000000000203",
+      x: 10.0,
+      y: 1.5,
+      dependencies: [
+        "5C040000000001FB",
+        "5C040000000001FC",
+        "5C040000000001FD",
+        "5C040000000001FE",
+        "5C040000000001FF",
+        "5C04000000000200",
+        "5C04000000000201",
+        "5C04000000000202",
+        "5C040000000000D4"
+      ],
+      tasks: [
+        {
+          id: "5C040000000005EB",
+          type: "advancement",
+          advancement: "cataclysm:kill_all_bosses"
+        }
+      ],
+      rewards: [
+        {
+          id: "5C040000000009D3",
+          type: "xp",
+          xp: 200
+        }
+      ],
+      shape: "diamond"
+    }
+  ]
+}
