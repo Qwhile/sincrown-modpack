@@ -1,26 +1,27 @@
-# 整合包 v1 逐文件清单 · 罪冕 v0.4.0
+# 整合包 v0.4.1 逐文件清单 · 罪冕 v0.4.0
 
 导出时：56 个 JAR；37 个 Modrinth 主项 + 14 个依赖，FTB 官方 Maven 3 个，主模组本地 1 个。暮色森林 4.8.3345 本地 1 个，已内置两端，Sound Physics 为预发布选装。
-本清单对应组装后的本地工程。`dist/` 中的两个包附在 GitHub v1 发布页；`modrinth.index.json` 和其余外部依赖由脚本生成、下载。`.work/` 为本机临时目录，不参与交付。
+本清单对应组装后的本地工程。`dist/` 中的两个包附在 GitHub v0.4.1 发布页；`modrinth.index.json` 和其余外部依赖由脚本生成、下载。`.work/` 为本机临时目录，不参与交付。
 
-实测：指定虚拟环境及 Python 3.12 标准 tomllib 均退出 0，18 份工程 JSON/MCMeta、3 TOML、8 SNBT、4 KubeJS。5 章 53 任务、164 个唯一 ID、61 条有效依赖无环；17 个主模组 ID（12 进度、5 物品），8 个标签路径及 82 项可选第三方引用。Node 事件模拟通过；客户端 56 个 JAR、服务端 48 个 JAR；两包各含一份暮色森林，SHA-256 相同，20 个暮色联动条目已核对。未在实际游戏实例运行。
+实测：指定虚拟环境导出、静态校验和 Node 事件模拟均退出 0，19 份工程 JSON/MCMeta、3 TOML、8 SNBT、5 KubeJS。5 章 53 任务、164 个唯一 ID、61 条有效依赖无环；19 个主模组引用（12 进度、5 物品、2 书籍标识），8 个标签路径及 82 项可选第三方引用。Node 事件模拟通过；客户端 56 个 JAR、服务端 48 个 JAR；两包各含一份暮色森林，SHA-256 相同，客户端 47 CDN + 9 直嵌；191 个模组键位、34 个原版键位，74 个世界操作键零冲突。未在实际游戏实例运行。
 
 ## SHA-256
 
 - `twilightforest-1.21.1-4.8.3345-universal.jar`：`493da16d10210f9f53a3c33b3d8fcb4ae9b14016ee420d753c894562bd9aba35`
-- `sincrown-0.4.0.jar`：`416352d86b514a69eba9b39d2f44488c25f8a834d729e665e00df909b8de0160`
-- `SinCrown-Eclipse-Pack-0.4.0-server.zip`：`549f46b06504cf26cbbf409b661e43375bd2a665edacdc23cd7c06df0b608270`
-- `SinCrown-Eclipse-Pack-0.4.0.mrpack`：`35ef357100258b7d567c50759ff8d2ca1b7e597aef079804fded2d3e9d1d303f`
+- `sincrown-0.4.0.jar`：`1a8a961428034c76486d3cd74f7d46207273bda365dc45612202fc13dc6e88de`
+- `SinCrown-Eclipse-Pack-0.4.1-server.zip`：`1fee338db3a4963d96ac1f4953a31d4ead4e759cb920d0dc7ac6b37cc8f363fc`
+- `SinCrown-Eclipse-Pack-0.4.1.mrpack`：`27a77e565a6e95e3e409ca87a04c1a28bf919fbba7103bea60d4c268e8f38c6f`
 
-## 工程与产物（102）
+## 工程与产物（107）
 
 |相对路径|用途|
 |---|---|
 |`.gitignore`|排除外部模组、缓存和导出物|
 |`BALANCING.md`|目标区间、经济与词缀调优|
-|`dist/SinCrown-Eclipse-Pack-0.4.0-server.zip`|服务端部署包|
-|`dist/SinCrown-Eclipse-Pack-0.4.0.mrpack`|客户端导入包|
+|`dist/SinCrown-Eclipse-Pack-0.4.1-server.zip`|服务端部署包|
+|`dist/SinCrown-Eclipse-Pack-0.4.1.mrpack`|客户端导入包|
 |`FILES.md`|逐文件清单及静态验收记录|
+|`manifests/keybindings.tsv`|全量字节码按键审计、上下文和预设对照|
 |`manifests/mods.json`|六组模组、来源、两端、用途和手动放置指引|
 |`manifests/resolved.json`|Modrinth 版本、依赖、来源和摘要锁|
 |`modrinth.index.json`|启动器下载与端别索引|
@@ -54,6 +55,8 @@
 |`overrides/config/sincrown_tuning/apotheosis.md`|词缀调优模板|
 |`overrides/config/sincrown_tuning/sound_physics_remastered.md`|立体声直通调音模板|
 |`overrides/defaultconfigs/sincrown-server.toml`|同步的服务器参数与新世界默认值|
+|`overrides/kubejs/client_scripts/sincrown_glossary.js`|客户端首启补载及 O 术语入口|
+|`overrides/kubejs/config/sincrown_keys.json`|首启按键补载数据|
 |`overrides/kubejs/server_scripts/sincrown_cataclysm.js`|八眼、唤醒与祭坛回锁|
 |`overrides/kubejs/server_scripts/sincrown_pack_recipes.js`|三类融合与三条洗涤平衡|
 |`overrides/kubejs/server_scripts/sincrown_starter_kit.js`|首次入服物资|
@@ -114,7 +117,9 @@
 |`overrides/mods/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar`|矿井探索 · both|
 |`overrides/mods/YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar`|下界要塞 · both|
 |`overrides/mods/YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar`|要塞重制 · both|
+|`overrides/options.txt`|仅按键的客户端预设|
 |`README.md`|安装、按键、联机、四幕与复现命令|
+|`scripts/audit_keys.py`|递归扫描 JAR、生成审计表和客户端按键预设|
 |`scripts/check_events.js`|Node 模拟事件回归|
 |`scripts/fetch_mods.py`|解析、下载、验签摘要、客户端与服端导出|
 |`scripts/validate_modpack.py`|JAR、资源、任务图、依赖和双端归档自检|

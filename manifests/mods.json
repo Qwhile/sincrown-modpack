@@ -1,6 +1,6 @@
 {
   "name": "SinCrown: Eclipse Pack",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "java": 21,
@@ -14,7 +14,7 @@
         "source": "local",
         "purpose": "世界堕落位阶、三罪与跨系技能",
         "filename": "sincrown-0.4.0.jar",
-        "sha256": "416352d86b514a69eba9b39d2f44488c25f8a834d729e665e00df909b8de0160"
+        "sha256": "1a8a961428034c76486d3cd74f7d46207273bda365dc45612202fc13dc6e88de"
       },
       {
         "slug": "curios",
@@ -161,7 +161,8 @@
         "project_id": 227639,
         "url": "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest/files/7797302",
         "manual": "在官方页面手动下载 1.21.1 NeoForge 正式版，原文件名放到 overrides/mods/，以 --require-twilight 强制检查。",
-        "filename": "twilightforest-1.21.1-4.8.3345-universal.jar"
+        "filename": "twilightforest-1.21.1-4.8.3345-universal.jar",
+        "sha256": "493da16d10210f9f53a3c33b3d8fcb4ae9b14016ee420d753c894562bd9aba35"
       },
       {
         "slug": "yungs-better-dungeons",

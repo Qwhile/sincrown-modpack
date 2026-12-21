@@ -1,5 +1,6 @@
-# O 切换数值栏，J 折叠引导；边缘光强度设为 0 可关闭。
+# 整合包：O 术语速查，Shift + O 切换数值栏，J 折叠引导；边缘光强度设为 0 可关闭。
 statPanelMode = "ALWAYS"
 guidanceTrackerEnabled = true
 vignetteIntensity = 0.65
 floatingFeedbackEnabled = true
+procFeedEnabled = true

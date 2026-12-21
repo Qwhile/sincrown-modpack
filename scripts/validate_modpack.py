@@ -4,7 +4,8 @@ from collections import Counter
 from graphlib import TopologicalSorter
 from pathlib import Path
 sys.dont_write_bytecode=True
-from fetch_mods import ROOT, OVR, MODS, MAN, LOCK, digest, tomllib
+from fetch_mods import ROOT, OVR, MODS, MAN, LOCK, digest, tomllib, client_config
+from audit_keys import audit
 
 JAR=MODS/'sincrown-0.4.0.jar'
 SOURCE=ROOT.parent/'sincrown/build/libs'/JAR.name
@@ -41,17 +42,26 @@ def configs():
             rule=(kind,lo,hi)
         elif method=='defineEnum':rule=(str,None,None)
         else:check(signature=='Z',key);rule=(bool,None,None)
+        check(key not in limits[side.lower()],('duplicate config',side,key))
         limits[side.lower()][key]=rule
+    count=sum(map(len,limits.values()))
+    check(count==len(re.findall(r'\$Builder\.define\w*:',body)) and all(limits.values()),
+          'unsupported SinCrownConfig builder call')
     modes=set(re.findall(r'StatPanelMode (\w+);',javap('com.sincrown.config.SinCrownConfig$StatPanelMode')))
     for side,rules in limits.items():
         p=OVR/'config'/('sincrown-'+side+'.toml');vals=tomllib.loads(read(p))
-        check(vals.keys()==rules.keys() and len(vals)==(12 if side=='server' else 4),(side,vals.keys(),rules.keys()))
+        check(vals.keys()==rules.keys(),(side,'missing',rules.keys()-vals.keys(),'extra',vals.keys()-rules.keys()))
         for key,(typ,lo,hi) in rules.items():
             v=vals[key];check(type(v) is typ,key+' type')
             if lo is not None:check(math.isfinite(v) and lo<=v<=hi,(key,v,lo,hi))
             if typ is str:check(v in modes,(v,modes))
-        if side=='server':check(p.read_bytes()==(OVR/'defaultconfigs'/p.name).read_bytes(),'server config drift')
-    print('PASS config: 12 server + 4 client keys, bytecode types/ranges/enum, defaultconfigs identical')
+        if side=='server':
+            check(p.read_bytes()==(OVR/'defaultconfigs'/p.name).read_bytes(),'server config drift')
+            target=dict(bossHealthMultiplier=1.6,bossDamageMultiplier=1.25,bossHealthCap=8192,
+                        envyEssenceScale=1.0,greedWealthScale=1.0,wrathPowerScale=1.0)
+            check(target.items()<=vals.items(),'pack balance drift')
+        else:check(vals.get('procFeedEnabled') is True,'proc feed disabled')
+    print(f"PASS config: {len(limits['server'])} server + {len(limits['client'])} client keys, bytecode types/ranges/enum, defaultconfigs identical")
 
 def quests():
     # Project SNBT uses a strict subset: plain field names, quoted strings, decimal numbers and arrays.
@@ -119,11 +129,16 @@ def assets(z,adv,items):
                 check(isinstance(v,dict) and v.get('required') is False,(path,v));entries+=1
     check(tags==8,'expected 8 SinCrown tags')
     refs=set();typed=set()
+    for lang in ('zh_cn','en_us'):
+        loads(z.read(f'assets/sincrown/patchouli_books/apocalypse_book/{lang}/entries/glossary.json'))
     for f in [*PACK.rglob('*'),*JS.rglob('*.js'),*Q.rglob('*.snbt')]:
         if not f.is_file(): continue
         for match in re.finditer(r'(#?)sincrown:([a-z0-9_/.-]+)',read(f)):
             tag,name=match.groups();ref='sincrown:'+name;refs.add(ref)
-            if tag:check(any(i.endswith('/'+name+'.json') and i.startswith(prefix+'tags/') for i in files),ref)
+            if f.name=='sincrown_glossary.js':
+                check(name in ('apocalypse_book','glossary'),ref)
+                typed.add(('book',ref))
+            elif tag:check(any(i.endswith('/'+name+'.json') and i.startswith(prefix+'tags/') for i in files),ref)
             elif 'entity_type' in f.parts:check(literal(name,entities),ref);typed.add(('entity',ref))
             elif (ref in adv and f.suffix=='.snbt' and 'advancement' in match.string[match.start()-25:match.start()]) or f.suffix=='.mcfunction':
                 check(prefix+'advancement/'+name+'.json' in files,ref);typed.add(('adv',ref))
@@ -144,9 +159,15 @@ def dependencies():
     check(len(MAN['groups'])==6 and len({m['mod_id'] for m in mods})==len(mods),'manifest')
     for m in mods:
         check(m['side'] in ('both','client','server') and m['source'] in ('local','modrinth','curseforge') and type(m['required'])==bool and m['slug'] and m['purpose'],m)
-    if not LOCK.exists():print('INFO resolution pending; offline project only');return
+    check(LOCK.is_file(),'missing resolution lock')
     lock=loads(read(LOCK));rows=lock['rows'];check(lock['manifest']==digest(ROOT/'manifests/mods.json'),'stale manifest')
+    rows_by_path={'mods/'+r['filename']:r for r in rows}
+    check(len(rows_by_path)==len(rows),'duplicate locked JAR path')
     jars=list(MODS.glob('*.jar'));available={'minecraft','neoforge'};required=set()
+    local={'mods/'+m['filename']:m for m in mods if m['source'] in ('local','curseforge') or m.get('maven')}
+    all_paths=rows_by_path.keys() | local.keys()
+    check(not (rows_by_path.keys() & local.keys()) and len(all_paths)==56+int(lock['beta'])
+          and all_paths=={'mods/'+j.name for j in jars},'local JAR set differs from release manifest')
     def collect(z):
         if 'META-INF/neoforge.mods.toml' in z.namelist():
             data=tomllib.loads(z.read('META-INF/neoforge.mods.toml').decode('utf-8-sig'))
@@ -157,33 +178,67 @@ def dependencies():
                 with zipfile.ZipFile(io.BytesIO(z.read(i))) as nested:collect(nested)
     for f in jars:
         with zipfile.ZipFile(f) as z:collect(z)
-    for row in rows+[m for m in mods if m.get('maven')]:
-        f=MODS/row['filename'];check(digest(f)==row['sha512'],f)
+    for path,row in rows_by_path.items():
+        f=OVR/path
+        check(f.stat().st_size==row['size'] and all(digest(f,k)==row[k] for k in ('sha1','sha512')),f)
+    for path,row in local.items():
+        alg='sha512' if row.get('maven') else 'sha256'
+        check(digest(OVR/path,alg)==row[alg],path)
     check(required<=available,required-available)
     for m in mods:
         if m['required']:check(m['mod_id'] in available,m['slug'])
     print('PASS manifest:',len(mods),'entries;',len(jars),'verified JARs incl. nested required mod IDs; absent:',sorted(set(m['mod_id'] for m in mods)-available))
-    for server in (ROOT/'dist').glob('*-server.zip'):
-        excluded={r['filename'] for r in rows if r['side']=='client'}|{'sincrown-client.toml'}
-        expected={f.relative_to(OVR).as_posix():f for f in OVR.rglob('*') if f.is_file() and f.name not in excluded}
+    dist=ROOT/'dist'
+    base='SinCrown-Eclipse-Pack-'+MAN['version']
+    check((dist/(base+'-server.zip')).is_file() and (dist/(base+'.mrpack')).is_file(),'missing release archives')
+    for server in dist.glob(base+'-server.zip'):
+        excluded={r['filename'] for r in rows if r['side']=='client'}
+        expected={f.relative_to(OVR).as_posix():f for f in OVR.rglob('*') if f.is_file() and f.name not in excluded and not client_config(f)}
         with zipfile.ZipFile(server) as z:
-            check(set(z.namelist())==set(expected),'server ZIP side mismatch')
+            check(len(z.infolist())==len(expected) and set(z.namelist())==set(expected),'server ZIP side mismatch')
+            check(not any(Path(n).name in ('options.txt','sincrown_keys.json','sincrown_glossary.js') for n in z.namelist()),'client settings in server')
             for name,path in expected.items():
                 check(hashlib.sha256(z.read(name)).hexdigest()==digest(path,'sha256'),name)
         print('PASS server:',sum(n.endswith('.jar') for n in expected),'JARs, verified server-only archive contents')
-    for mr in (ROOT/'dist').glob('*.mrpack'):
+    for mr in dist.glob(base+'.mrpack'):
         with zipfile.ZipFile(mr) as z:
+            names=set(z.namelist())
+            check(len(names)==len(z.infolist()),'duplicate mrpack entry')
             check(z.testzip() is None,'CRC');idx=loads(z.read('modrinth.index.json'))
-            check(idx==loads(read(ROOT/'modrinth.index.json')) and idx['formatVersion']==1 and idx['dependencies']=={'minecraft':'1.21.1','neoforge':'21.1.268'},'index')
-            paths={r['path'] for r in idx['files']};check(len(paths)==len(rows)==len(idx['files']),'index duplicates')
+            check(idx==loads(read(ROOT/'modrinth.index.json')) and idx['formatVersion']==1 and idx['versionId']==MAN['version'] and idx['dependencies']=={'minecraft':'1.21.1','neoforge':'21.1.268'},'index')
+            paths={r['path'] for r in idx['files']}
+            jars_in_zip={n.removeprefix('overrides/') for n in names if n.startswith('overrides/mods/') and n.endswith('.jar')}
+            check(not paths & jars_in_zip and paths | jars_in_zip==all_paths, 'CDN/embedded overlap or incomplete coverage')
+            check('overrides/options.txt' in names,'missing client options')
+            for path in jars_in_zip:
+                row=local.get(path) or rows_by_path[path]
+                alg='sha256' if 'sha256' in row else 'sha512'
+                with z.open('overrides/'+path) as stream:
+                    h=hashlib.new(alg)
+                    while chunk:=stream.read(1048576):h.update(chunk)
+                    check(h.hexdigest()==row[alg],('embedded digest',path))
+            check(len(paths)==len(idx['files']),'index duplicates')
+            check(paths<=rows_by_path.keys(),('unlocked index paths',paths-rows_by_path.keys()))
             for entry in idx['files']:
-                f=OVR/entry['path'];check(entry['fileSize']==f.stat().st_size and all(digest(f,k)==entry['hashes'][k] for k in ('sha1','sha512')),f)
-            expected={'modrinth.index.json'}
-            for p in OVR.rglob('*'):
-                if p.is_file() and p.relative_to(OVR).as_posix() not in paths:
-                    name=p.relative_to(ROOT).as_posix();expected.add(name);check(z.read(name)==p.read_bytes(),name)
-            check(expected==set(z.namelist()),'archive extras')
-            print('PASS mrpack:',len(paths),'CDN downloads,',len(expected)-1,'overrides, CRC and hashes')
+                row=rows_by_path[entry['path']]
+                check(entry['fileSize']==row['size'] and all(entry['hashes'][k]==row[k] for k in ('sha1','sha512')),entry['path'])
+                env={k:'required' if row['side'] in ('both',k) else 'unsupported' for k in ('client','server')}
+                check(entry['downloads']==[row['url']] and entry['env']==env,entry['path'])
+            expected={p.relative_to(ROOT).as_posix():p for p in OVR.rglob('*')
+                      if p.is_file() and p.relative_to(OVR).as_posix() not in paths}
+            expected['modrinth.index.json']=ROOT/'modrinth.index.json'
+            check(names==expected.keys(),('missing',expected.keys()-names,'extra or also on CDN',names-expected.keys()))
+            for name,p in expected.items():
+                info=z.getinfo(name)
+                method=zipfile.ZIP_STORED if p.suffix.lower()=='.jar' else zipfile.ZIP_DEFLATED
+                check(info.compress_type==method and info.file_size==p.stat().st_size,name)
+                with z.open(info) as archived,p.open('rb') as original:
+                    while chunk:=original.read(1024*1024):
+                        check(archived.read(len(chunk))==chunk,name)
+            bundled=len(rows_by_path.keys()-paths)
+            embedded=len(jars_in_zip)
+            print(f'PASS mrpack: {len(paths)} CDN downloads; overrides/mods/: {embedded} JARs ({bundled} Modrinth + {embedded-bundled} local/CF/FTB)')
+            print(f'PASS archive: {len(expected)-1} overrides, {len(all_paths)} unique JARs, CRC, ZIP_STORED JARs, SHA-1/256/512, client-only options')
 
 def main():
     sha=digest(JAR,'sha256');check(sha==digest(SOURCE,'sha256')==MAN['groups']['core'][0]['sha256'],'main JAR drift')
@@ -193,9 +248,9 @@ def main():
     for p in jsfiles:loads(read(p))
     for p in tf:tomllib.loads(read(p))
     print('PASS JSON/mcmeta:',len(jsfiles),'TOML:',len(tf),tomllib.__name__)
-    configs();adv,items=quests()
+    configs();audit();adv,items=quests()
     with zipfile.ZipFile(JAR) as z:
-        meta=tomllib.loads(z.read('META-INF/neoforge.mods.toml').decode());check(meta['mods'][0]['version']==MAN['version']=='0.4.0','version')
+        meta=tomllib.loads(z.read('META-INF/neoforge.mods.toml').decode());check(meta['mods'][0]['version']=='0.4.0','main mod version')
         scripts(z);assets(z,adv,items)
     subprocess.run(['node',str(ROOT/'scripts/check_events.js')],check=True)
     dependencies();print('ALL STATIC CHECKS PASSED')

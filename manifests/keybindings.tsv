@@ -1,0 +1,258 @@
+jar	classes	key_ref_classes	factory	name	context	default	preset
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.advancements	UNIVERSAL	key.keyboard.l	key.keyboard.l
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.attack	IN_GAME	key.mouse.left	key.mouse.left
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.back	IN_GAME	key.keyboard.s	key.keyboard.s
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.chat	IN_GAME	key.keyboard.t	key.keyboard.t
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.command	IN_GAME	key.keyboard.slash	key.keyboard.semicolon
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.drop	UNIVERSAL	key.keyboard.q	key.keyboard.q
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.forward	IN_GAME	key.keyboard.w	key.keyboard.w
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.fullscreen	UNIVERSAL	key.keyboard.f11	key.keyboard.f11
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.hotbar.1	UNIVERSAL	key.keyboard.1	key.keyboard.1
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.hotbar.2	UNIVERSAL	key.keyboard.2	key.keyboard.2
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.hotbar.3	UNIVERSAL	key.keyboard.3	key.keyboard.3
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.hotbar.4	UNIVERSAL	key.keyboard.4	key.keyboard.4
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.hotbar.5	UNIVERSAL	key.keyboard.5	key.keyboard.5
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.hotbar.6	UNIVERSAL	key.keyboard.6	key.keyboard.6
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.hotbar.7	UNIVERSAL	key.keyboard.7	key.keyboard.7
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.hotbar.8	UNIVERSAL	key.keyboard.8	key.keyboard.8
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.hotbar.9	UNIVERSAL	key.keyboard.9	key.keyboard.9
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.inventory	UNIVERSAL	key.keyboard.e	key.keyboard.e
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.jump	IN_GAME	key.keyboard.space	key.keyboard.space
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.left	IN_GAME	key.keyboard.a	key.keyboard.a
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.loadToolbarActivator	UNIVERSAL	key.keyboard.x	key.keyboard.unknown
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.pickItem	UNIVERSAL	key.mouse.middle	key.mouse.middle
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.playerlist	IN_GAME	key.keyboard.tab	key.keyboard.tab
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.right	IN_GAME	key.keyboard.d	key.keyboard.d
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.saveToolbarActivator	UNIVERSAL	key.keyboard.c	key.keyboard.unknown
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.screenshot	UNIVERSAL	key.keyboard.f2	key.keyboard.f2
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.smoothCamera	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.sneak	IN_GAME	key.keyboard.left.shift	key.keyboard.left.shift
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.socialInteractions	UNIVERSAL	key.keyboard.p	key.keyboard.p
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.spectatorOutlines	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.sprint	IN_GAME	key.keyboard.left.control	key.keyboard.left.control
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.swapOffhand	UNIVERSAL	key.keyboard.f	key.keyboard.f
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.togglePerspective	IN_GAME	key.keyboard.f5	key.keyboard.f5
+Minecraft 1.21.1	-	0	net.minecraft.client.Options	key.use	UNIVERSAL	key.mouse.right	key.mouse.right
+Apotheosis-1.21.1-8.9.1.jar	560	4	dev.shadowsoffire.apotheosis.client.AdventureKeys	key.apotheosis.compare_equipment	GUI	key.keyboard.left.shift	key.keyboard.left.shift
+Apotheosis-1.21.1-8.9.1.jar	560	4	dev.shadowsoffire.apotheosis.client.AdventureKeys	key.apotheosis.link_item_to_chat	GUI	key.keyboard.t:SHIFT	key.keyboard.t:SHIFT
+Apotheosis-1.21.1-8.9.1.jar	560	4	dev.shadowsoffire.apotheosis.client.AdventureKeys	key.apotheosis.open_world_tier_select	IN_GAME	key.keyboard.t:CONTROL	key.keyboard.f9
+Apotheosis-1.21.1-8.9.1.jar	560	4	dev.shadowsoffire.apotheosis.client.AdventureKeys	key.apotheosis.toggle_attribute_bonuses	IN_GAME	key.keyboard.k:CONTROL	key.keyboard.unknown
+Apotheosis-1.21.1-8.9.1.jar	560	4	dev.shadowsoffire.apotheosis.client.AdventureKeys	key.apotheosis.toggle_radial_mining	IN_GAME	key.keyboard.o:CONTROL	key.keyboard.unknown
+ApothicAttributes-1.21.1-2.11.0.jar	124	0	-	-	-	-	-
+ApothicEnchanting-1.21.1-1.6.4.jar	153	1	-	-	-	-	-
+ApothicSpawners-1.21.1-1.4.0.jar	33	0	-	-	-	-	-
+appleskin-neoforge-mc1.21-3.0.9.jar	36	0	-	-	-	-	-
+architectury-13.0.12-neoforge.jar	382	2	-	-	-	-	-
+artifacts-neoforge-13.2.5.jar	359	7	artifacts.registry.ModKeyMappings	artifacts.key.charm_of_shrinking.toggle	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+artifacts-neoforge-13.2.5.jar	359	7	artifacts.registry.ModKeyMappings	artifacts.key.charm_of_sinking.toggle	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+artifacts-neoforge-13.2.5.jar	359	7	artifacts.registry.ModKeyMappings	artifacts.key.helium_flamingo.activate	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+artifacts-neoforge-13.2.5.jar	359	7	artifacts.registry.ModKeyMappings	artifacts.key.night_vision_goggles.toggle	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+artifacts-neoforge-13.2.5.jar	359	7	artifacts.registry.ModKeyMappings	artifacts.key.scarf_of_invisibility.toggle	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+artifacts-neoforge-13.2.5.jar	359	7	artifacts.registry.ModKeyMappings	artifacts.key.universal_attractor.toggle	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+balm-neoforge-1.21.1-21.0.68.jar	605	36	-	-	-	-	-
+better-advanced-tooltips-2101.1.0-build.5.jar	9	0	-	-	-	-	-
+bettercombat-neoforge-2.4.0+1.21.1.jar	176	3	net.bettercombat.client.Keybindings	keybinds.bettercombat.feint	UNIVERSAL	key.keyboard.unknown	key.keyboard.x
+bettercombat-neoforge-2.4.0+1.21.1.jar	176	3	net.bettercombat.client.Keybindings	keybinds.bettercombat.toggle_mine_with_weapons	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+cloth-config-15.0.166-neoforge.jar	633	2	-	-	-	-	-
+corpse-neoforge-1.21.1-1.1.22.jar	128	2	de.maxhenkel.corpse.Main	key.corpse.death_history	UNIVERSAL	key.keyboard.u	key.keyboard.f8
+create-1.21.1-6.0.10.jar	3805	31	com.simibubi.create.AllKeys	create.keyinfo.alt_modifier	UNIVERSAL	key.keyboard.left.alt	key.keyboard.right.alt
+create-1.21.1-6.0.10.jar	3805	31	com.simibubi.create.AllKeys	create.keyinfo.ctrl_modifier	UNIVERSAL	key.keyboard.left.control	key.keyboard.right.control
+create-1.21.1-6.0.10.jar	3805	31	com.simibubi.create.AllKeys	create.keyinfo.rotate_menu	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+create-1.21.1-6.0.10.jar	3805	31	com.simibubi.create.AllKeys	create.keyinfo.shift_modifier	UNIVERSAL	key.keyboard.left.shift	key.keyboard.home
+create-1.21.1-6.0.10.jar	3805	31	com.simibubi.create.AllKeys	create.keyinfo.toolbelt	UNIVERSAL	key.keyboard.left.alt	key.keyboard.equal
+create-1.21.1-6.0.10.jar	3805	31	com.simibubi.create.AllKeys	create.keyinfo.toolmenu	UNIVERSAL	key.keyboard.left.alt	key.keyboard.minus
+create-1.21.1-6.0.10.jar	3805	31	net.createmod.ponder.enums.PonderKeybinds	key.ponder.ponder	UNIVERSAL	key.keyboard.w	key.keyboard.i
+curios-neoforge-9.6.1+1.21.1.jar	150	4	top.theillusivec4.curios.client.KeyRegistry	key.curios.open.desc	UNIVERSAL	key.keyboard.g	key.keyboard.g
+entityculling-neoforge-1.12.3-mc1.21.1.jar	945	4	dev.tr7zw.entityculling.KeybindHolder	key.entityculling.toggle	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+FarmersDelight-1.21.1-1.3.4.jar	292	1	-	-	-	-	-
+ferritecore-7.0.3-neoforge.jar	77	0	-	-	-	-	-
+ftb-library-neoforge-2101.1.41.jar	536	8	-	-	-	-	-
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.cycle_pinned_tracker	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui.extended_info	GUI	key.keyboard.f1	key.keyboard.f1
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui.move_down	GUI	key.keyboard.down	key.keyboard.down
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui.move_left	GUI	key.keyboard.left	key.keyboard.left
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui.move_right	GUI	key.keyboard.right	key.keyboard.right
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui.move_up	GUI	key.keyboard.up	key.keyboard.up
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui.next_chapter	GUI	key.keyboard.tab	key.keyboard.tab
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui.player_prefs	GUI	key.keyboard.p:CONTROL	key.keyboard.p:CONTROL
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui.prev_chapter	GUI	key.keyboard.tab:SHIFT	key.keyboard.tab:SHIFT
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui.recenter	GUI	key.keyboard.space	key.keyboard.space
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui.search	GUI	key.keyboard.f:CONTROL	key.keyboard.f:CONTROL
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui.zoom_in	GUI	key.keyboard.equal	key.keyboard.equal
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui.zoom_out	GUI	key.keyboard.minus	key.keyboard.minus
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui.zoom_reset	GUI	key.keyboard.0	key.keyboard.0
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_editor.complete_object	GUI	key.keyboard.c:ALT	key.keyboard.c:ALT
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_editor.copy	GUI	key.keyboard.c:CONTROL	key.keyboard.c:CONTROL
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_editor.delete	GUI	key.keyboard.delete	key.keyboard.delete
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_editor.force_delete	GUI	key.keyboard.delete:SHIFT	key.keyboard.delete:SHIFT
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_editor.paste	GUI	key.keyboard.v:CONTROL	key.keyboard.v:CONTROL
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_editor.redo	GUI	key.keyboard.y:CONTROL	key.keyboard.y:CONTROL
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_editor.reload_theme	GUI	key.keyboard.f5	key.keyboard.f5
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_editor.reset_object	GUI	key.keyboard.r:ALT	key.keyboard.r:ALT
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_editor.reward_tables	GUI	key.keyboard.t:CONTROL	key.keyboard.t:CONTROL
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_editor.save	GUI	key.keyboard.s:CONTROL	key.keyboard.s:CONTROL
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_editor.select_all	GUI	key.keyboard.a:CONTROL	key.keyboard.a:CONTROL
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_editor.select_none	GUI	key.keyboard.d:CONTROL	key.keyboard.d:CONTROL
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_editor.toggle_crosshairs	GUI	key.keyboard.r:CONTROL	key.keyboard.r:CONTROL
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_editor.undo	GUI	key.keyboard.z:CONTROL	key.keyboard.z:CONTROL
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_quest_panel.add_image	GUI	key.keyboard.i	key.keyboard.i
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_quest_panel.add_line	GUI	key.keyboard.l	key.keyboard.l
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_quest_panel.add_page_break	GUI	key.keyboard.p	key.keyboard.p
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_quest_panel.edit_desc	GUI	key.keyboard.d	key.keyboard.d
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_quest_panel.edit_quest_props	GUI	key.keyboard.q	key.keyboard.q
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_quest_panel.edit_subtitle	GUI	key.keyboard.s	key.keyboard.s
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.gui_quest_panel.edit_title	GUI	key.keyboard.t	key.keyboard.t
+ftb-quests-neoforge-2101.1.42.jar	527	8	dev.ftb.mods.ftbquests.client.FTBQuestsKeyMappings	key.ftbquests.quests	IN_GAME	key.keyboard.unknown	key.keyboard.f6
+ftb-teams-neoforge-2101.1.12.jar	134	1	dev.ftb.mods.ftbteams.client.FTBTeamsClient	key.ftbteams.open_gui	UNIVERSAL	key.keyboard.unknown	key.keyboard.f7
+fzzy_config-0.7.7+fix1+1.21+neoforge.jar	940	0	-	-	-	-	-
+geckolib-neoforge-1.21.1-4.9.6.jar	264	0	-	-	-	-	-
+irons_lib-1.21.1-2.5.0.jar	141	2	-	-	-	-	-
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spell_bar_modifier	IN_GAME	key.keyboard.left.alt	key.keyboard.unknown
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spell_quick_cast_1	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spell_quick_cast_10	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spell_quick_cast_11	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spell_quick_cast_12	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spell_quick_cast_13	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spell_quick_cast_14	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spell_quick_cast_15	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spell_quick_cast_2	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spell_quick_cast_3	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spell_quick_cast_4	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spell_quick_cast_5	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spell_quick_cast_6	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spell_quick_cast_7	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spell_quick_cast_8	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spell_quick_cast_9	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spell_wheel	IN_GAME	key.keyboard.r	key.keyboard.left.alt
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spell_wheel_toggle	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+irons_spellbooks-1.21.1-3.16.5.jar	1214	5	io.redspace.ironsspellbooks.player.KeyMappings	key.irons_spellbooks.spellbook_cast	IN_GAME	key.keyboard.v	key.keyboard.c
+Jade-1.21.1-NeoForge-15.10.6.jar	301	8	snownee.jade.JadeClient	key.jade.config	IN_GAME	key.keyboard.keypad.0	key.keyboard.keypad.0
+Jade-1.21.1-NeoForge-15.10.6.jar	301	8	snownee.jade.JadeClient	key.jade.narrate	IN_GAME	key.keyboard.keypad.5	key.keyboard.keypad.5
+Jade-1.21.1-NeoForge-15.10.6.jar	301	8	snownee.jade.JadeClient	key.jade.show_overlay	IN_GAME	key.keyboard.keypad.1	key.keyboard.keypad.1
+Jade-1.21.1-NeoForge-15.10.6.jar	301	8	snownee.jade.JadeClient	key.jade.show_recipes	IN_GAME	key.keyboard.keypad.3	key.keyboard.keypad.3
+Jade-1.21.1-NeoForge-15.10.6.jar	301	8	snownee.jade.JadeClient	key.jade.show_uses	IN_GAME	key.keyboard.keypad.4	key.keyboard.keypad.4
+Jade-1.21.1-NeoForge-15.10.6.jar	301	8	snownee.jade.JadeClient	key.jade.toggle_liquid	IN_GAME	key.keyboard.keypad.2	key.keyboard.keypad.2
+Jade-1.21.1-NeoForge-15.10.6.jar	301	8	snownee.jade.util.ClientProxy	key.jade.show_details	IN_GAME	key.keyboard.left.shift	key.keyboard.grave.accent
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.bookmark	JEI_GUI_HOVER	key.keyboard.a	key.keyboard.a
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.cheatItemStack	JEI_GUI_HOVER_CHEAT_MODE	key.mouse.left:SHIFT	key.mouse.left:SHIFT
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.cheatItemStack2	JEI_GUI_HOVER_CHEAT_MODE	key.mouse.middle	key.mouse.middle
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.cheatItemStackToInventory	JEI_GUI_HOVER_CHEAT_MODE	key.mouse.left:ALT	key.mouse.left:ALT
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.cheatOneItem	JEI_GUI_HOVER_CHEAT_MODE	key.mouse.left	key.mouse.left
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.cheatOneItem2	JEI_GUI_HOVER_CHEAT_MODE	key.mouse.right	key.mouse.right
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.cheatOneItemToInventory	JEI_GUI_HOVER_CHEAT_MODE	key.mouse.right:ALT	key.mouse.right:ALT
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.clearSearchBar	JEI_GUI_HOVER_SEARCH	key.mouse.right	key.mouse.right
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.closeRecipeGui	GUI	key.keyboard.escape	key.keyboard.escape
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.copy.recipe.id	GUI	key.keyboard.unknown	key.keyboard.unknown
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.focusSearch	GUI	key.keyboard.f:CONTROL	key.keyboard.f:CONTROL
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.maxTransferRecipeBookmark	JEI_GUI_HOVER_BOOKMARK	key.mouse.left:CONTROL	key.mouse.left:CONTROL
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.maxTransferRecipeGui	GUI	key.keyboard.unknown	key.keyboard.unknown
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.nextCategory	GUI	key.keyboard.page.down:SHIFT	key.keyboard.page.down:SHIFT
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.nextPage	GUI	key.keyboard.unknown	key.keyboard.unknown
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.nextRecipePage	GUI	key.keyboard.page.down	key.keyboard.page.down
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.nextSearch	JEI_GUI_FOCUSED_SEARCH	key.keyboard.down:ALT	key.keyboard.down:ALT
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.pauseRecipeCycling	GUI	key.keyboard.left.shift	key.keyboard.left.shift
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.previousCategory	GUI	key.keyboard.page.up:SHIFT	key.keyboard.page.up:SHIFT
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.previousPage	GUI	key.keyboard.unknown	key.keyboard.unknown
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.previousRecipePage	GUI	key.keyboard.page.up	key.keyboard.page.up
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.previousSearch	JEI_GUI_FOCUSED_SEARCH	key.keyboard.up:ALT	key.keyboard.up:ALT
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.quickMove	JEI_GUI_HOVER	key.mouse.left:SHIFT	key.mouse.left:SHIFT
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.recipeBack	GUI	key.keyboard.backspace	key.keyboard.backspace
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.recipeForward	GUI	key.keyboard.unknown	key.keyboard.unknown
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.shareToChat	JEI_GUI_HOVER	key.keyboard.unknown	key.keyboard.unknown
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.showRecipe	JEI_GUI_HOVER	key.keyboard.r	key.keyboard.r
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.showRecipe2	JEI_GUI_HOVER	key.mouse.left	key.mouse.left
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.showUses	JEI_GUI_HOVER	key.keyboard.u	key.keyboard.u
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.showUses2	JEI_GUI_HOVER	key.mouse.right	key.mouse.right
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.toggleBookmarkOverlay	GUI	key.keyboard.unknown	key.keyboard.unknown
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.toggleCheatMode	GUI	key.keyboard.unknown	key.keyboard.unknown
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.toggleCheatModeConfigButton	JEI_GUI_HOVER_CONFIG_BUTTON	key.mouse.left:CONTROL	key.mouse.left:CONTROL
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.toggleEditMode	GUI	key.keyboard.unknown	key.keyboard.unknown
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.toggleHideIngredient	JEI_GUI_HOVER_INGREDIENT	key.mouse.left:CONTROL	key.mouse.left:CONTROL
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.toggleHideIngredientsWhenNotSearching	JEI_GUI_HOVER_CONFIG_BUTTON	key.mouse.right:CONTROL	key.mouse.right:CONTROL
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.toggleOverlay	GUI	key.keyboard.o:CONTROL	key.keyboard.o:CONTROL
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.toggleWildcardHideIngredient	JEI_GUI_HOVER_INGREDIENT	key.mouse.right:CONTROL	key.mouse.right:CONTROL
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.transferRecipeBookmark	JEI_GUI_HOVER_BOOKMARK	key.mouse.left:SHIFT	key.mouse.left:SHIFT
+jei-1.21.1-neoforge-19.76.1.484.jar	3878	91	mezz.jei.gui.config.InternalKeyMappings	key.jei.transferRecipeGui	GUI	key.keyboard.unknown	key.keyboard.unknown
+kotlinforforge-5.13.0-all.jar	4707	0	-	-	-	-	-
+kubejs-neoforge-2101.7.2-build.381.jar	1173	6	dev.latvian.mods.kubejs.client.KubeJSClientEventHandler	key.kubejs.kubedex	UNIVERSAL	key.keyboard.k	key.keyboard.unknown
+L_Ender's Cataclysm 1.21.1-3.33.jar	1313	6	com.github.L_Ender.cataclysm.init.ModKeybind	key.cataclysm.ability	UNIVERSAL	key.keyboard.v	key.keyboard.backslash
+L_Ender's Cataclysm 1.21.1-3.33.jar	1313	6	com.github.L_Ender.cataclysm.init.ModKeybind	key.cataclysm.boots_ability	UNIVERSAL	key.keyboard.v	key.keyboard.apostrophe
+L_Ender's Cataclysm 1.21.1-3.33.jar	1313	6	com.github.L_Ender.cataclysm.init.ModKeybind	key.cataclysm.chestplate_ability	UNIVERSAL	key.keyboard.y	key.keyboard.right.bracket
+L_Ender's Cataclysm 1.21.1-3.33.jar	1313	6	com.github.L_Ender.cataclysm.init.ModKeybind	key.cataclysm.helmet_ability	UNIVERSAL	key.keyboard.c	key.keyboard.left.bracket
+lionfishapi-3.1.jar	51	0	-	-	-	-	-
+lithium-neoforge-0.15.4+mc1.21.1.jar	610	0	-	-	-	-	-
+mezz_config-1.21.1-neoforge-0.7.6-standalone.jar	234	0	-	-	-	-	-
+modernfix-neoforge-5.28.0+mc1.21.1.jar	340	1	org.embeddedt.modernfix.neoforge.init.ModernFixClientForge	key.modernfix.config	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+MouseTweaks-neoforge-mc1.21-2.26.1.jar	22	0	-	-	-	-	-
+Patchouli-1.21.1-93-NEOFORGE.jar	198	6	-	-	-	-	-
+Paxi-1.21.1-NeoForge-5.1.3.jar	15	0	-	-	-	-	-
+Placebo-1.21.1-9.9.4.jar	164	3	dev.shadowsoffire.placebo.patreon.TrailsManager	placebo.toggleTrails	UNIVERSAL	key.keyboard.keypad.9	key.keyboard.keypad.9
+Placebo-1.21.1-9.9.4.jar	164	3	dev.shadowsoffire.placebo.patreon.WingsManager	placebo.toggleWings	UNIVERSAL	key.keyboard.keypad.8	key.keyboard.keypad.8
+player-animation-lib-forge-2.0.4+1.21.1.jar	127	0	-	-	-	-	-
+rhino-2101.2.7-build.85.jar	346	0	-	-	-	-	-
+simplyswords-neoforge-1.70.2-1.21.1.jar	1068	1	net.sweenus.simplyswords.client.AbilityKeybindHandler	key.simplyswords.mainhand_ability	UNIVERSAL	key.keyboard.unknown	key.keyboard.y
+simplyswords-neoforge-1.70.2-1.21.1.jar	1068	1	net.sweenus.simplyswords.client.AbilityKeybindHandler	key.simplyswords.offhand_ability	UNIVERSAL	key.keyboard.unknown	key.keyboard.u
+SimplyTooltips-neoforge-0.1.5.jar	149	5	net.sweenus.simplytooltips.client.TooltipKeybinds	key.simplytooltips.capture_gif	UNIVERSAL	key.keyboard.h	key.keyboard.unknown
+SimplyTooltips-neoforge-0.1.5.jar	149	5	net.sweenus.simplytooltips.client.TooltipKeybinds	key.simplytooltips.cycle_tab	UNIVERSAL	key.keyboard.g	key.keyboard.unknown
+sincrown-0.4.0.jar	192	5	com.sincrown.client.SinCrownClient	key.sincrown.greed_vault	UNIVERSAL	key.keyboard.h	key.keyboard.h
+sincrown-0.4.0.jar	192	5	com.sincrown.client.SinCrownClient	key.sincrown.guidance	UNIVERSAL	key.keyboard.j	key.keyboard.j
+sincrown-0.4.0.jar	192	5	com.sincrown.client.SinCrownClient	key.sincrown.live_stats	UNIVERSAL	key.keyboard.o	key.keyboard.o
+sincrown-0.4.0.jar	192	5	com.sincrown.client.SinCrownClient	key.sincrown.slot_1	UNIVERSAL	key.keyboard.r	key.keyboard.r
+sincrown-0.4.0.jar	192	5	com.sincrown.client.SinCrownClient	key.sincrown.slot_2	UNIVERSAL	key.keyboard.v	key.keyboard.v
+sincrown-0.4.0.jar	192	5	com.sincrown.client.SinCrownClient	key.sincrown.slot_3	UNIVERSAL	key.keyboard.z	key.keyboard.z
+sincrown-0.4.0.jar	192	5	com.sincrown.client.SinCrownClient	key.sincrown.slot_4	UNIVERSAL	key.keyboard.b	key.keyboard.b
+sincrown-0.4.0.jar	192	5	com.sincrown.client.SinCrownClient	key.sincrown.tree	UNIVERSAL	key.keyboard.k	key.keyboard.k
+sodium-neoforge-0.8.15+mc1.21.1.jar	871	0	-	-	-	-	-
+sophisticatedbackpacks-1.21.1-3.26.27.2292.jar	406	5	net.p3pp3rf1y.sophisticatedbackpacks.client.KeybindHandler	key.sophisticatedbackpacks.inventory_interaction	IN_GAME	key.keyboard.c	key.keyboard.unknown
+sophisticatedbackpacks-1.21.1-3.26.27.2292.jar	406	5	net.p3pp3rf1y.sophisticatedbackpacks.client.KeybindHandler	key.sophisticatedbackpacks.open_backpack	BackpackKeyConflictContext	key.keyboard.b	key.keyboard.n
+sophisticatedbackpacks-1.21.1-3.26.27.2292.jar	406	5	net.p3pp3rf1y.sophisticatedbackpacks.client.KeybindHandler	key.sophisticatedbackpacks.toggle_upgrade_1	UNIVERSAL	key.keyboard.z:ALT	key.keyboard.unknown
+sophisticatedbackpacks-1.21.1-3.26.27.2292.jar	406	5	net.p3pp3rf1y.sophisticatedbackpacks.client.KeybindHandler	key.sophisticatedbackpacks.toggle_upgrade_2	UNIVERSAL	key.keyboard.x:ALT	key.keyboard.unknown
+sophisticatedbackpacks-1.21.1-3.26.27.2292.jar	406	5	net.p3pp3rf1y.sophisticatedbackpacks.client.KeybindHandler	key.sophisticatedbackpacks.toggle_upgrade_3	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+sophisticatedbackpacks-1.21.1-3.26.27.2292.jar	406	5	net.p3pp3rf1y.sophisticatedbackpacks.client.KeybindHandler	key.sophisticatedbackpacks.toggle_upgrade_4	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+sophisticatedbackpacks-1.21.1-3.26.27.2292.jar	406	5	net.p3pp3rf1y.sophisticatedbackpacks.client.KeybindHandler	key.sophisticatedbackpacks.toggle_upgrade_5	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+sophisticatedbackpacks-1.21.1-3.26.27.2292.jar	406	5	net.p3pp3rf1y.sophisticatedbackpacks.client.KeybindHandler	key.sophisticatedbackpacks.tool_swap	IN_GAME	key.keyboard.unknown	key.keyboard.unknown
+sophisticatedcore-1.21.1-1.5.52.2544.jar	863	3	net.p3pp3rf1y.sophisticatedcore.client.ClientEventHandler	key.sophisticatedcore.sort	SophisticatedScreenKeyConflictContext	key.mouse.middle	key.mouse.middle
+sophisticatedcore-1.21.1-1.5.52.2544.jar	863	3	net.p3pp3rf1y.sophisticatedcore.client.ClientEventHandler	key.sophisticatedcore.transfer_to_inventory	ContainerScreenKeyConflictContext	key.keyboard.right.bracket	key.keyboard.unknown
+sophisticatedcore-1.21.1-1.5.52.2544.jar	863	3	net.p3pp3rf1y.sophisticatedcore.client.ClientEventHandler	key.sophisticatedcore.transfer_to_storage	ContainerScreenKeyConflictContext	key.keyboard.left.bracket	key.keyboard.unknown
+sophisticatedstorage-1.21.1-1.6.31.2284.jar	447	0	-	-	-	-	-
+Structory_26.2_v1.3.7.jar	0	0	-	-	-	-	-
+twilightforest-1.21.1-4.8.3345-universal.jar	1976	6	twilightforest.init.TFKeyBinds	key.twilightforest.item_display_map_cycle	UNIVERSAL	key.keyboard.c	key.keyboard.unknown
+twilightforest-1.21.1-4.8.3345-universal.jar	1976	6	twilightforest.init.TFKeyBinds	key.twilightforest.red_thread_vision	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+twilightforest-1.21.1-4.8.3345-universal.jar	1976	6	twilightforest.init.TFKeyBinds	key.twilightforest.swap_hotbar	UNIVERSAL	key.keyboard.v	key.keyboard.unknown
+twilightforest-1.21.1-4.8.3345-universal.jar	1976	6	twilightforest.init.TFKeyBinds	key.twilightforest.zoom	UNIVERSAL	key.keyboard.z	key.keyboard.unknown
+waystones-neoforge-1.21.1-21.1.48.jar	388	0	-	-	-	-	-
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_alternative_list_players	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_display_all_sets	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_enlarge_map	UNIVERSAL	key.keyboard.z	key.keyboard.slash
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_instant_waypoint	UNIVERSAL	key.keyboard.keypad.add	key.keyboard.keypad.add
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_new_waypoint	UNIVERSAL	key.keyboard.b	key.keyboard.comma
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_reverse_entity_radar	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_switch_waypoint_set	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_toggle_entity_radar	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_toggle_grid	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_toggle_light_overlay	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_toggle_manual_cave_mode	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_toggle_map	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_toggle_map_waypoints	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_toggle_pac_chunk_claims	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_toggle_slime	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_toggle_tracked_players_in_world	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_toggle_tracked_players_on_map	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_toggle_waypoints	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_waypoints_key	UNIVERSAL	key.keyboard.u	key.keyboard.period
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_zoom_in	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.minimap.controls.key.MinimapKeyMappings	gui.xaero_zoom_out	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.xminimap.controls.key.XMinimapKeyMappings	gui.xaero_minimap_server_profiles	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaerominimap-neoforge-1.21.1-26.6.0.jar	1034	47	xaero.hud.xminimap.controls.key.XMinimapKeyMappings	gui.xaero_minimap_settings	UNIVERSAL	key.keyboard.y	key.keyboard.unknown
+xaeroworldmap-neoforge-1.21.1-1.47.0.jar	715	18	xaero.map.controls.ControlsRegister	gui.xaero_map_zoom_in	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaeroworldmap-neoforge-1.21.1-1.47.0.jar	715	18	xaero.map.controls.ControlsRegister	gui.xaero_map_zoom_out	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaeroworldmap-neoforge-1.21.1-1.47.0.jar	715	18	xaero.map.controls.ControlsRegister	gui.xaero_open_map	UNIVERSAL	key.keyboard.m	key.keyboard.m
+xaeroworldmap-neoforge-1.21.1-1.47.0.jar	715	18	xaero.map.controls.ControlsRegister	gui.xaero_open_settings	UNIVERSAL	key.keyboard.right.bracket	key.keyboard.unknown
+xaeroworldmap-neoforge-1.21.1-1.47.0.jar	715	18	xaero.map.controls.ControlsRegister	gui.xaero_quick_confirm	UNIVERSAL	key.keyboard.right.shift	key.keyboard.right.shift
+xaeroworldmap-neoforge-1.21.1-1.47.0.jar	715	18	xaero.map.controls.ControlsRegister	gui.xaero_toggle_dimension	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+xaeroworldmap-neoforge-1.21.1-1.47.0.jar	715	18	xaero.map.controls.ControlsRegister	gui.xaero_world_map_server_settings	UNIVERSAL	key.keyboard.unknown	key.keyboard.unknown
+YungsApi-1.21.1-NeoForge-5.1.9.jar	191	0	-	-	-	-	-
+YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar	64	0	-	-	-	-	-
+YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar	51	0	-	-	-	-	-
+YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar	26	0	-	-	-	-	-
+YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar	32	0	-	-	-	-	-

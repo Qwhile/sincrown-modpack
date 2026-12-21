@@ -1,5 +1,5 @@
 """Resolve stable NeoForge releases, verify bytes, and export an importable local pack."""
-import argparse, hashlib, json, os, shutil, sys, time, zipfile
+import argparse, hashlib, json, math, os, shutil, sys, time, zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import quote, urlsplit
@@ -17,8 +17,13 @@ MAN = json.loads((ROOT/'manifests/mods.json').read_text('utf8'))
 MC = MAN['minecraft']
 API = 'https://api.modrinth.com/v2/'
 QUERY = '?loaders=%5B%22neoforge%22%5D&game_versions=%5B%22'+MC+'%22%5D'
-UA = 'SinCrown-Eclipse-Pack/0.4.0 (github.com/yemingchenxin/sincrown)'
+UA = f"SinCrown-Eclipse-Pack/{MAN['version']} (github.com/yemingchenxin/sincrown-modpack)"
 LOCK = ROOT/'manifests/resolved.json'
+
+def client_config(path):
+    return path.relative_to(OVR).as_posix() in {
+        'options.txt', 'config/sincrown-client.toml', 'kubejs/config/sincrown_keys.json'
+    } or OVR/'kubejs/client_scripts' in path.parents
 
 def request(url, dest=None):
     for attempt in range(3):
@@ -113,35 +118,62 @@ def ids(path):
         if 'META-INF/neoforge.mods.toml' not in z.namelist():return set()
         return {m['modId'] for m in tomllib.loads(z.read('META-INF/neoforge.mods.toml').decode('utf-8-sig'))['mods']}
 
-def export(rows,local):
+def export(rows,local,bundle_over_mb=10.0):
     dist=ROOT/'dist';dist.mkdir(exist_ok=True)
+    threshold=None if bundle_over_mb is None else bundle_over_mb*1024*1024
+    cdn_rows=[];bundled_rows=[]
+    for r in rows:
+        size=(MODS/r['filename']).stat().st_size
+        if size!=r['size']:raise ValueError('size mismatch: '+r['filename'])
+        if threshold is not None and size>threshold:
+            bundled_rows.append(r)
+        else:
+            cdn_rows.append(r)
+    embedded=local|{MODS/r['filename'] for r in bundled_rows}
+    cdn_paths={MODS/r['filename'] for r in cdn_rows}
+    if len(embedded)+len(cdn_paths)!=len(local)+len(rows) or embedded & cdn_paths:
+        raise ValueError('duplicate or overlapping JAR paths')
     index=dict(formatVersion=1,game='minecraft',versionId=MAN['version'],name=MAN['name'],dependencies={'minecraft':MC,'neoforge':MAN['neoforge']},files=[])
-    for r in sorted(rows,key=lambda a:a['filename']):
+    for r in sorted(cdn_rows,key=lambda a:a['filename']):
         index['files'].append(dict(path='mods/'+r['filename'],hashes={k:r[k] for k in ('sha1','sha512')},fileSize=r['size'],downloads=[r['url']],env={k:'required' if r['side'] in ('both',k) else 'unsupported' for k in ('client','server')}))
     idx=ROOT/'modrinth.index.json';put(idx,index)
-    out=dist/'SinCrown-Eclipse-Pack-0.4.0.mrpack'
+    base='SinCrown-Eclipse-Pack-'+MAN['version']
+    out=dist/(base+'.mrpack')
     with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED) as z:
         z.write(idx,idx.name)
         for path in sorted(OVR.rglob('*')):
-            if path.is_file() and (MODS not in path.parents or path in local): z.write(path,path.relative_to(ROOT).as_posix())
-    print('EXPORTED',out)
-    server=dist/'SinCrown-Eclipse-Pack-0.4.0-server.zip'
+            if not path.is_file() or path in cdn_paths:continue
+            jar=path.suffix.lower()=='.jar'
+            if jar and MODS in path.parents and path not in embedded:
+                raise ValueError('unmanaged JAR: '+str(path))
+            z.write(path,path.relative_to(ROOT).as_posix(),compress_type=zipfile.ZIP_STORED if jar else zipfile.ZIP_DEFLATED)
+    print(f'{len(cdn_rows)} CDN downloads; overrides/mods/: {len(embedded)} JARs ({len(bundled_rows)} Modrinth + {len(local)} local/CF/FTB)')
+    for r in sorted(bundled_rows,key=lambda r:r['size'],reverse=True):
+        print(f"  BUNDLED {r['filename']} ({r['size']/1024**2:.2f} MiB)")
+    print('EXPORTED',out,f'({out.stat().st_size/1024**2:.2f} MiB, {out.stat().st_size} bytes)')
+    server=dist/(base+'-server.zip')
     client_only={r['filename'] for r in rows if r['side']=='client'}
     with zipfile.ZipFile(server,'w',zipfile.ZIP_DEFLATED,compresslevel=1) as z:
         for path in sorted(OVR.rglob('*')):
-            if path.is_file() and path.name not in client_only and path.name!='sincrown-client.toml':
+            if path.is_file() and path.name not in client_only and not client_config(path):
                 z.write(path,path.relative_to(OVR).as_posix())
-    print('SERVER',server)
+    print('SERVER',server,f'({server.stat().st_size/1024**2:.2f} MiB, {server.stat().st_size} bytes)')
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--dry-run',action='store_true',help='plan only; no network or writes unless --online')
     p.add_argument('--online',action='store_true',help='also resolve all API metadata in dry-run')
     p.add_argument('--export-mrpack',action='store_true')
+    mode=p.add_mutually_exclusive_group()
+    mode.add_argument('--bundle-over-mb',type=float,default=10.0,metavar='FLOAT',
+                      help='embed Modrinth JARs strictly larger than this size in MiB (default: 10; 0: all)')
+    mode.add_argument('--cdn-only',action='store_true',help='download all Modrinth JARs via the index')
     p.add_argument('--with-beta',action='store_true',help='allow Sound Physics pre-release')
     p.add_argument('--locked',action='store_true',help='reuse verified resolution')
     p.add_argument('--require-twilight',action='store_true')
     a=p.parse_args()
+    if not math.isfinite(a.bundle_over_mb) or a.bundle_over_mb<0:
+        p.error('--bundle-over-mb must be a finite non-negative number')
     if a.dry_run and a.export_mrpack:p.error('dry-run cannot write archives')
     specs=[m for ms in MAN['groups'].values() for m in ms]
     if len({m['mod_id'] for m in specs})!=len(specs):raise ValueError('duplicate mod ID')
@@ -158,6 +190,7 @@ def main():
             if len(jars)>1:raise ValueError('duplicate '+m['mod_id'])
             if jars:
                 if jars[0].name!=m['filename']:raise ValueError('expected '+m['filename'])
+                if digest(jars[0],'sha256')!=m['sha256']:raise ValueError('modified jar: '+m['filename'])
                 local.add(jars[0])
             else:
                 print('MANUAL',m['slug'],m['url'],'-> overrides/mods/')
@@ -180,8 +213,8 @@ def main():
     managed=local|{MODS/r['filename'] for r in rows}
     extra=set(MODS.glob('*.jar'))-managed
     if extra:raise ValueError('move stale/unmanaged jars outside mods first: '+str([i.name for i in extra]))
-    put(LOCK,dict(manifest=digest(ROOT/'manifests/mods.json'),beta=a.with_beta,rows=rows))
-    if a.export_mrpack:export(rows,local)
+    if not a.locked:put(LOCK,dict(manifest=digest(ROOT/'manifests/mods.json'),beta=a.with_beta,rows=rows))
+    if a.export_mrpack:export(rows,local,None if a.cdn_only else a.bundle_over_mb)
 
 if __name__=='__main__':
     try:main()

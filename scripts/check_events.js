@@ -52,3 +52,37 @@ function scenario(installed) {
   cast(false,'POST');cast(true,'PRE');assert.equal(commands.length,0);cast(true,'POST');assert.equal(commands.length,3);assert(commands.every(c=>c.includes('hero')))
 }
 scenario(true);scenario(false);console.log('PASS mock events: restore, gates, rollback, clear alternative, announcements, trinity participants, starter kit, optional absence')
+
+function clientScenario(custom, initialized) {
+  const root = path.join(__dirname, '../overrides/kubejs')
+  const preset = JSON.parse(fs.readFileSync(path.join(root, 'config/sincrown_keys.json'), 'utf8'))
+  const books = [], applied = {}
+  let tick, clicks=0, shift=false, saved=0, reset=0
+  const mc = {player:{}, screen:null, getOverlay:()=>null, options:{
+    keyMappings:Object.keys(preset).map(name=>({
+      getName:()=>name, isDefault:()=>!(custom && name==='key.command'),
+      setKeyModifierAndCode:(mod, key)=>{assert.equal(mod,'NONE');applied[name]=key},
+      consumeClick:()=>clicks>0 && !!clicks--
+    })), save:()=>saved++
+  }}
+  const env = {
+    Java:{loadClass:name=>({
+      Minecraft:{getInstance:()=>mc}, Screen:{hasShiftDown:()=>shift},
+      KeyMapping:{resetMapping:()=>reset++}, InputConstants:{getKey:k=>k}, KeyModifier:{NONE:'NONE'},
+      PatchouliAPI:{get:()=>({openBookEntry:(...args)=>books.push(args)})}, ResourceLocation:{parse:id=>id}
+    }[name.split('.').pop()] || name)},
+    JsonIO:{read:p=>p.includes('/local/')?{initialized}:preset, write:(_,v)=>{initialized=v.initialized}},
+    NativeEvents:{onEvent:(name,fn)=>{assert.match(name,/ClientTickEvent\$Pre$/);tick=fn}}
+  }
+  const fresh=!custom && !initialized
+  vm.runInNewContext(fs.readFileSync(path.join(root,'client_scripts/sincrown_glossary.js'),'utf8'),env)
+  tick();tick()
+  assert.deepEqual(applied,fresh?preset:{})
+  assert.equal(saved,+fresh);assert.equal(reset,+fresh);assert(initialized)
+  mc.screen={};clicks=1;tick();assert.equal(clicks,1)
+  mc.screen=null;shift=true;tick();assert.equal(clicks,1)
+  shift=false;clicks=3;tick();tick();assert.equal(clicks,0)
+  assert.deepEqual(books,[['sincrown:apocalypse_book','sincrown:glossary',0]])
+}
+clientScenario(false,false);clientScenario(true,false);clientScenario(false,true)
+console.log('PASS mock client: first-load preset, custom keys preserved, O glossary, Shift+O stats, GUI and repeat guards')
