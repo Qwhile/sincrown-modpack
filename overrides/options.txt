@@ -44,6 +44,11 @@ key_key.twilightforest.swap_hotbar:key.keyboard.unknown
 key_key.twilightforest.item_display_map_cycle:key.keyboard.unknown
 key_key.sophisticatedcore.transfer_to_storage:key.keyboard.unknown
 key_key.sophisticatedcore.transfer_to_inventory:key.keyboard.unknown
+key_key.refinedstorage.focus_search_bar:key.keyboard.unknown
+key_key.refinedstorage.clear_crafting_grid_matrix_to_inventory:key.keyboard.unknown
+key_key.refinedstorage.open_wireless_grid:key.keyboard.unknown
+key_key.refinedstorage.open_portable_grid:key.keyboard.unknown
+key_key.refinedstorage.open_wireless_autocrafting_monitor:key.keyboard.unknown
 key_key.ponder.ponder:key.keyboard.i
 key_create.keyinfo.toolmenu:key.keyboard.minus
 key_create.keyinfo.toolbelt:key.keyboard.equal

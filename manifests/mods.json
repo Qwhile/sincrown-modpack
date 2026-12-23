@@ -265,8 +265,8 @@
         "purpose": "远征背包"
       },
       {
-        "slug": "sophisticated-storage",
-        "mod_id": "sophisticatedstorage",
+        "slug": "refined-storage",
+        "mod_id": "refinedstorage",
         "side": "both",
         "required": false,
         "source": "modrinth",

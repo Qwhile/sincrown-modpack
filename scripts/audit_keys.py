@@ -65,6 +65,11 @@ PRESET = {
     'key.twilightforest.swap_hotbar': 'unknown', 'key.twilightforest.item_display_map_cycle': 'unknown',
     'key.sophisticatedcore.transfer_to_storage': 'unknown',
     'key.sophisticatedcore.transfer_to_inventory': 'unknown',
+    'key.refinedstorage.focus_search_bar': 'unknown',
+    'key.refinedstorage.clear_crafting_grid_matrix_to_inventory': 'unknown',
+    'key.refinedstorage.open_wireless_grid': 'unknown',
+    'key.refinedstorage.open_portable_grid': 'unknown',
+    'key.refinedstorage.open_wireless_autocrafting_monitor': 'unknown',
     'key.ponder.ponder': 'i', 'create.keyinfo.toolmenu': 'minus', 'create.keyinfo.toolbelt': 'equal',
     'create.keyinfo.shift_modifier': 'home', 'create.keyinfo.ctrl_modifier': 'right.control',
     'create.keyinfo.alt_modifier': 'right.alt', 'key.jade.show_details': 'grave.accent',
@@ -83,6 +88,7 @@ def scan():
     InternalKeyMappings KubeJSClientEventHandler ModKeybind ModernFixClientForge
     TrailsManager WingsManager AbilityKeybindHandler TooltipKeybinds SinCrownClient
     KeybindHandler ClientEventHandler TFKeyBinds MinimapKeyMappings XMinimapKeyMappings ControlsRegister
+    RSClientModInitializer
     """.split()
     classes = {}
 
@@ -100,6 +106,10 @@ def scan():
             cls = name[:-6].replace('/', '.')
             refs[jar].append(cls)
             short = cls.split('.')[-1]
+            if short == 'KeyMappings' and not cls.startswith('io.redspace.ironsspellbooks.'):
+                continue
+            if cls == 'com.refinedmods.refinedstorage.neoforge.ClientModInitializer':
+                short = 'RSClientModInitializer'
             if short not in registrars:
                 continue
             if short == 'ClientEventHandler' and 'sophisticatedcore' not in cls:
@@ -124,9 +134,10 @@ def scan():
             paths.append(str(path))
         text = subprocess.check_output(['javap', '-p', '-c', *paths], encoding='utf8', errors='replace')
     bodies = {}
+    by_cls = {cls: key for key, (_, cls, _) in classes.items()}
     for block in text.split('Compiled from ')[1:]:
         cls = re.search(r'\bclass ([\w.$]+)', block)[1]
-        bodies[cls.split('.')[-1]] = block
+        bodies[by_cls[cls]] = block
     return counts, refs, classes, bodies
 
 def mappings(bodies):
@@ -206,6 +217,15 @@ def mappings(bodies):
                     'Unbound': -1, 'MouseLeft':'mouse.left', 'MouseRight':'mouse.right', 'MouseMiddle':'mouse.middle'
                 }[build]
                 add(site, name, key, field(block,'JeiKeyConflictContext',None), field(block,'JeiKeyModifier','NONE'))
+        elif site == 'RSClientModInitializer':
+            body = body.split('onRegisterKeyMappings(')[-1].split('private static ')[0]
+            for code_text, _ in re.findall(r'\bnew\s+#\d+\s+// class net/minecraft/client/KeyMapping\n(.*?)KeyMapping\."<init>":\(([^)]+)\)', body, re.S):
+                raw = re.search(r'ContentNames\.(\w+)_TRANSLATION_KEY:', code_text)[1].lower().replace('clear_crafting_matrix_', 'clear_crafting_grid_matrix_')
+                name = 'key.refinedstorage.' + raw
+                ctx = field(code_text, 'KeyConflictContext', 'UNIVERSAL')
+                mod = field(code_text, 'KeyModifier', 'NONE')
+                key = -1 if 'InputConstants.UNKNOWN' in code_text else number(code_text)
+                add(site, name, key, ctx, mod)
         else:
             # Xaero World Map registers two fallback actions only if Minimap is absent.
             if site == 'ControlsRegister':

@@ -1,5 +1,5 @@
 {
-  "manifest": "d27f0ae95adf85086fdd989ff5a031b4c8f70fd91234904e654384c77da5f8030351fe129f419dacfc0056c0373de9adfce32f74a86ad3e21977391b5d234225",
+  "manifest": "c50b7ef85e95b33a1add20dc0fa0091337b4ea5e5f7d3a43f639245f016e9326bc6a697e31e7702ea46856bc1b62bc74a1062cbaa2e5065e0c91865e0c8c9e46",
   "beta": false,
   "rows": [
     {
@@ -406,21 +406,16 @@
       ]
     },
     {
-      "project": "hMlaZH8f",
-      "version": "UqI8RVOa",
-      "slug": "sophisticated-storage",
+      "project": "KDvYkUg3",
+      "version": "zrBlKyrE",
+      "slug": "refined-storage",
       "side": "both",
-      "filename": "sophisticatedstorage-1.21.1-1.6.31.2284.jar",
-      "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/UqI8RVOa/sophisticatedstorage-1.21.1-1.6.31.2284.jar",
-      "size": 2120828,
-      "sha1": "84885e396d36b8629de5138baec2d1eb7dd3d3a7",
-      "sha512": "f74d856c6623545c18316eae1bf13666639b1664cf9d2ec956e8698e2eaf4fd3c5168e76b348bd40611e576d5fe890ee25821829057505096748bc8838d48984",
-      "deps": [
-        {
-          "project": "nmoqTijg",
-          "pin": null
-        }
-      ]
+      "filename": "refinedstorage-neoforge-2.0.10.jar",
+      "url": "https://cdn.modrinth.com/data/KDvYkUg3/versions/zrBlKyrE/refinedstorage-neoforge-2.0.10.jar",
+      "size": 4370976,
+      "sha1": "e4f1e8e92a5c35314b771373ec16ed261b2cb327",
+      "sha512": "3361e42cb16232beaf9ee64cb7132738c0a2f23ffbfc1cf5a46cbc308bef04f275390c824ffba837f667daf7f75613f563910aa8a9f15ce4d2aabc632e509f0c",
+      "deps": []
     },
     {
       "project": "LOpKHB2A",

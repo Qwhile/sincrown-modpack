@@ -1,16 +1,16 @@
 # 整合包 v0.4.1 逐文件清单 · 罪冕 v0.4.0
 
 导出时：56 个 JAR；37 个 Modrinth 主项 + 14 个依赖，FTB 官方 Maven 3 个，主模组本地 1 个。暮色森林 4.8.3345 本地 1 个，已内置两端，Sound Physics 为预发布选装。
-本清单对应组装后的本地工程。`dist/` 中的两个包附在 GitHub v0.4.1 发布页；`modrinth.index.json` 和其余外部依赖由脚本生成、下载。`.work/` 为本机临时目录，不参与交付。
+本清单对应组装后的本地工程。`dist/` 中的两个包附在 GitHub v0.4.1 发布页（下列双端归档 SHA-256 为将 Sophisticated Storage 替换为 Refined Storage 2.0.10 后本地重新导出结果）；`modrinth.index.json` 和其余外部依赖由脚本生成、下载。`.work/` 为本机临时目录，不参与交付。
 
-实测：指定虚拟环境导出、静态校验和 Node 事件模拟均退出 0，19 份工程 JSON/MCMeta、3 TOML、8 SNBT、5 KubeJS。5 章 53 任务、164 个唯一 ID、61 条有效依赖无环；19 个主模组引用（12 进度、5 物品、2 书籍标识），8 个标签路径及 82 项可选第三方引用。Node 事件模拟通过；客户端 56 个 JAR、服务端 48 个 JAR；两包各含一份暮色森林，SHA-256 相同，客户端 47 CDN + 9 直嵌；191 个模组键位、34 个原版键位，74 个世界操作键零冲突。未在实际游戏实例运行。
+实测：指定虚拟环境导出、静态校验和 Node 事件模拟均退出 0，19 份工程 JSON/MCMeta、3 TOML、8 SNBT、5 KubeJS。5 章 53 任务、164 个唯一 ID、61 条有效依赖无环；19 个主模组引用（12 进度、5 物品、2 书籍标识），8 个标签路径及 82 项可选第三方引用。Node 事件模拟通过；客户端 56 个 JAR、服务端 48 个 JAR；两包各含一份暮色森林，SHA-256 相同，客户端 47 CDN + 9 直嵌；197 个模组键位、34 个原版键位，74 个世界操作键零冲突。未在实际游戏实例运行。
 
 ## SHA-256
 
 - `twilightforest-1.21.1-4.8.3345-universal.jar`：`493da16d10210f9f53a3c33b3d8fcb4ae9b14016ee420d753c894562bd9aba35`
 - `sincrown-0.4.0.jar`：`1a8a961428034c76486d3cd74f7d46207273bda365dc45612202fc13dc6e88de`
-- `SinCrown-Eclipse-Pack-0.4.1-server.zip`：`1fee338db3a4963d96ac1f4953a31d4ead4e759cb920d0dc7ac6b37cc8f363fc`
-- `SinCrown-Eclipse-Pack-0.4.1.mrpack`：`27a77e565a6e95e3e409ca87a04c1a28bf919fbba7103bea60d4c268e8f38c6f`
+- `SinCrown-Eclipse-Pack-0.4.1-server.zip`：`33510ce3065179116009c7a2c507f7add46bd2415c744ae47c3a04e07fb15ded`
+- `SinCrown-Eclipse-Pack-0.4.1.mrpack`：`aab2f59fd2f0791eddb4e83fb695eba790e0c707245591093a4fe45a7dae601c`
 
 ## 工程与产物（107）
 
@@ -100,6 +100,7 @@
 |`overrides/mods/Paxi-1.21.1-NeoForge-5.1.3.jar`|全局数据包加载 · both|
 |`overrides/mods/Placebo-1.21.1-9.9.4.jar`|神化底层库 · both|
 |`overrides/mods/player-animation-lib-forge-2.0.4+1.21.1.jar`|武器与施法动画 · both|
+|`overrides/mods/refinedstorage-neoforge-2.0.10.jar`|营地仓储（精致存储） · both|
 |`overrides/mods/rhino-2101.2.7-build.85.jar`|KubeJS 脚本引擎 Rhino · both|
 |`overrides/mods/simplyswords-neoforge-1.70.2-1.21.1.jar`|异型武器与流派 · both|
 |`overrides/mods/SimplyTooltips-neoforge-0.1.5.jar`|神兵提示库 · both|
@@ -107,7 +108,6 @@
 |`overrides/mods/sodium-neoforge-0.8.15+mc1.21.1.jar`|区块渲染 · client|
 |`overrides/mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar`|远征背包 · both|
 |`overrides/mods/sophisticatedcore-1.21.1-1.5.52.2544.jar`|精妙系列共享库 · both|
-|`overrides/mods/sophisticatedstorage-1.21.1-1.6.31.2284.jar`|营地仓储 · both|
 |`overrides/mods/Structory_26.2_v1.3.7.jar`|地表遗迹 · both|
 |`overrides/mods/waystones-neoforge-1.21.1-21.1.48.jar`|营地传送网络 · both|
 |`overrides/mods/xaerominimap-neoforge-1.21.1-26.6.0.jar`|近距导航 · client|
