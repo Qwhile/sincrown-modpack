@@ -1,0 +1,5 @@
+{
+  "mod.refinedstorage": "Refined Storage（精致存储）",
+  "key.refinedstorage.clear_crafting_grid_matrix_to_inventory": "将合成格中的物品移回物品栏",
+  "key.refinedstorage.clear_crafting_grid_matrix_to_network": "将合成格中的物品存回网络"
+}

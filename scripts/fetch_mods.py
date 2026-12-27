@@ -23,7 +23,7 @@ LOCK = ROOT/'manifests/resolved.json'
 def client_config(path):
     return path.relative_to(OVR).as_posix() in {
         'options.txt', 'config/sincrown-client.toml', 'kubejs/config/sincrown_keys.json'
-    } or OVR/'kubejs/client_scripts' in path.parents
+    } or OVR/'kubejs/client_scripts' in path.parents or OVR/'kubejs/assets' in path.parents
 
 def request(url, dest=None):
     for attempt in range(3):
